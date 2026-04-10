@@ -1,0 +1,136 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String       @id @default(cuid())
+  name          String?
+  email         String       @unique
+  passwordHash  String
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  memberships   Membership[]
+}
+
+model Workspace {
+  id                   String          @id @default(cuid())
+  name                 String
+  slug                 String          @unique
+  plan                 String          @default("FREE")
+  stripeCustomerId     String?
+  stripeSubscriptionId String?
+  stripePriceId        String?
+  stripeSubscriptionStatus String?
+  stripeCurrentPeriodEnd DateTime?
+  createdAt            DateTime        @default(now())
+  updatedAt            DateTime        @updatedAt
+  memberships          Membership[]
+  forms                Form[]
+}
+
+model Membership {
+  id          String         @id @default(cuid())
+  userId      String
+  workspaceId String
+  role        String         @default("OWNER")
+  createdAt   DateTime       @default(now())
+  user        User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  workspace   Workspace      @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, workspaceId])
+}
+
+model Form {
+  id                  String       @id @default(cuid())
+  workspaceId         String
+  title               String
+  description         String?
+  slug                String       @unique
+  status              String       @default("DRAFT")
+  accentColor         String       @default("#0f172a")
+  successMessage      String?      @default("Merci, votre demande a bien ete envoyee.")
+  successRedirectUrl  String?
+  qualifiedRedirectUrl String?
+  disqualifiedRedirectUrl String?
+  calendlyUrl         String?
+  requirePayment      Boolean      @default(false)
+  paymentAmountCents  Int?
+  paymentLabel        String?
+  embedEnabled        Boolean      @default(true)
+  createdAt           DateTime     @default(now())
+  updatedAt           DateTime     @updatedAt
+  workspace           Workspace    @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  fields              FormField[]
+  rules               AutomationRule[]
+  submissions         Submission[]
+
+  @@index([workspaceId])
+}
+
+model FormField {
+  id                    String     @id @default(cuid())
+  formId                String
+  key                   String
+  label                 String
+  type                  String
+  placeholder           String?
+  helpText              String?
+  required              Boolean    @default(false)
+  step                  Int        @default(1)
+  position              Int        @default(0)
+  options               String?
+  scoringWeight         Int        @default(0)
+  conditionalParentKey  String?
+  conditionalOperator   String?
+  conditionalValue      String?
+  createdAt             DateTime   @default(now())
+  updatedAt             DateTime   @updatedAt
+  form                  Form       @relation(fields: [formId], references: [id], onDelete: Cascade)
+
+  @@index([formId, step, position])
+}
+
+model AutomationRule {
+  id          String   @id @default(cuid())
+  formId      String
+  name        String
+  fieldKey    String?
+  operator    String
+  value       String?
+  scoreGt     Int?
+  tag         String?
+  scoreDelta  Int      @default(0)
+  redirectUrl String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  form        Form     @relation(fields: [formId], references: [id], onDelete: Cascade)
+
+  @@index([formId])
+}
+
+model Submission {
+  id             String           @id @default(cuid())
+  formId         String
+  status         String           @default("NEW")
+  leadName       String?
+  leadEmail      String?
+  leadPhone      String?
+  score          Int              @default(0)
+  isQualified    Boolean          @default(false)
+  tags           String?
+  answers        String
+  redirectTarget String?
+  paymentStatus  String?
+  paymentIntentId String?
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+  form           Form             @relation(fields: [formId], references: [id], onDelete: Cascade)
+
+  @@index([formId, createdAt])
+  @@index([leadEmail])
+}
