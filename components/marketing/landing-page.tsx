@@ -1,13 +1,9 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  BadgeCheck,
   CheckCircle2,
-  CreditCard,
-  Download,
   Filter,
   MousePointerClick,
-  ShieldCheck,
   Sparkles,
 } from "lucide-react";
 import { MarketingNavbar } from "@/components/marketing/navbar";
@@ -20,28 +16,31 @@ const proofStats = [
   { value: "+32%", label: "de prospects qualifiés en moyenne" },
   { value: "2x", label: "plus d’appels réservés sur les bons profils" },
   { value: "-6h", label: "de relances manuelles par semaine" },
+  { value: "120+", label: "tunnels créés" },
+  { value: "1 500+", label: "prospects traités" },
+];
+
+const painPoints = [
+  "Vous perdez du temps avec des prospects non qualifiés.",
+  "Vous faites encore de la prospection manuelle pour remplir votre agenda.",
+  "Vous n’avez pas assez de clients de manière prévisible.",
 ];
 
 const steps = [
   {
-    title: "Créez votre formulaire",
-    description: "Choisissez les questions utiles, pas un formulaire fourre-tout.",
+    title: "Le visiteur remplit votre formulaire",
+    description: "Vous captez l’intention avec un tunnel simple, clair et pensé pour convertir.",
     icon: MousePointerClick,
   },
   {
-    title: "Qualifiez les bons prospects",
-    description: "Score, tags et champs clés pour filtrer les demandes sérieuses.",
+    title: "FlowCapture qualifie automatiquement le prospect",
+    description: "Le système filtre les demandes sérieuses et identifie les profils prêts à avancer.",
     icon: Filter,
   },
   {
-    title: "Redirigez intelligemment",
-    description: "Les bons profils vont vers Calendly, les autres vers la bonne suite.",
+    title: "Le prospect est redirigé vers un appel ou un paiement",
+    description: "Les bons prospects réservent un appel ou passent au paiement sans relance manuelle.",
     icon: Sparkles,
-  },
-  {
-    title: "Convertissez en client",
-    description: "Faites réserver un appel ou payer dès la fin du formulaire.",
-    icon: CreditCard,
   },
 ];
 
@@ -71,23 +70,20 @@ const testimonials = [
   },
 ];
 
-const useCases = [
-  "Un freelance évite les clients non sérieux et ne perd plus de temps en appels inutiles.",
-  "Une agence qualifie avant appel, cadre le besoin plus vite et réduit les allers-retours.",
-  "Un consultant vend son audit avant même le premier échange et démarre avec des prospects engagés.",
-];
-
 const comparisonItems = [
   { tool: "Typeform", role: "collecte" },
   { tool: "Calendly", role: "prise de rendez-vous" },
   { tool: "FlowCapture", role: "qualification + redirection + paiement" },
 ];
 
-const trustItems = [
-  { label: "Stripe intégré", icon: CreditCard },
-  { label: "Export CSV", icon: Download },
-  { label: "Logique conditionnelle", icon: ShieldCheck },
+const reassuranceItems = [
+  "Sans carte bancaire",
+  "Tunnel prêt en moins de 2 minutes",
+  "Aucune configuration complexe",
 ];
+
+const positioningStatement =
+  "FlowCapture est un système qui automatise l’acquisition de prospects sans prospection manuelle.";
 
 function ProductPreview() {
   return (
@@ -103,8 +99,8 @@ function ProductPreview() {
       </div>
 
       <div className="p-6">
-        <div className="grid gap-5 md:grid-cols-[0.82fr_1.24fr_0.82fr] md:items-stretch">
-          <div className="flex h-full min-h-[268px] flex-col justify-between rounded-[22px] border border-slate-200/60 bg-[#fcfbf8] px-5 py-6 shadow-[0_4px_12px_rgba(15,23,42,0.02)] opacity-[0.88]">
+        <div className="grid gap-5 md:grid-cols-3 md:items-stretch">
+          <div className="flex h-full min-h-[268px] flex-col justify-between rounded-[22px] border border-slate-200/60 bg-[#fcfbf8] px-5 py-6 shadow-[0_4px_12px_rgba(15,23,42,0.02)] opacity-[0.84]">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">Étape 1</p>
               <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-slate-950">Formulaire</p>
@@ -116,7 +112,7 @@ function ProductPreview() {
             </div>
           </div>
 
-          <div className="relative flex h-full min-h-[284px] flex-col justify-between rounded-[24px] bg-[linear-gradient(180deg,#0f5d9f_0%,#0b4f89_100%)] px-6 py-6 text-white shadow-[0_28px_54px_rgba(13,76,136,0.24)] ring-1 ring-white/10">
+          <div className="relative flex h-full min-h-[268px] flex-col justify-between rounded-[24px] bg-[linear-gradient(180deg,#0f5d9f_0%,#0b4f89_100%)] px-6 py-6 text-white shadow-[0_28px_54px_rgba(13,76,136,0.24)] ring-1 ring-white/10">
             <div className="absolute inset-x-8 top-0 h-px bg-white/20" />
             <div className="flex items-start justify-between gap-3">
               <div>
@@ -149,7 +145,7 @@ function ProductPreview() {
             </div>
           </div>
 
-          <div className="flex h-full min-h-[268px] flex-col justify-between rounded-[22px] border border-slate-200/60 bg-white px-5 py-6 shadow-[0_4px_12px_rgba(15,23,42,0.02)] opacity-[0.88]">
+          <div className="flex h-full min-h-[268px] flex-col justify-between rounded-[22px] border border-slate-200/60 bg-white px-5 py-6 shadow-[0_4px_12px_rgba(15,23,42,0.02)] opacity-[0.84]">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">Étape 3</p>
               <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-slate-950">Conversion</p>
@@ -184,18 +180,15 @@ export function LandingPage() {
                   Pour freelances, agences et consultants qui vendent des services
                 </Badge>
                 <h1 className="mt-7 text-balance text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl md:text-6xl md:leading-[1.02]">
-                  Transformez vos prospects en appels ou paiements automatiquement
+                  Générez des clients automatiquement, même quand vous ne travaillez pas
                 </h1>
                 <p className="mt-6 max-w-[52ch] text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
-                  Filtrez les demandes sérieuses, envoyez les bons profils vers un appel et déclenchez un paiement quand il faut.
-                </p>
-                <p className="mt-3 text-lg font-medium text-slate-900">
-                  Moins de prospects inutiles. Plus de clients qualifiés.
+                  Capturez, qualifiez et redirigez vos prospects automatiquement sans effort.
                 </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
                   <Button size="lg" className="sm:min-w-[250px]" asChild>
                     <Link href="/sign-up">
-                      Créer mon tunnel gratuitement
+                      Obtenez vos premiers leads en 24h gratuitement
                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
@@ -203,38 +196,18 @@ export function LandingPage() {
                     <Link href="/f/audit-growth-call">Voir une démo</Link>
                   </Button>
                 </div>
-                <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-600 lg:justify-start">
-                  <span>Sans carte bancaire</span>
-                  <span className="hidden sm:inline text-slate-300">•</span>
-                  <span>Premier tunnel prêt en moins de 2 minutes</span>
-                  <span className="hidden sm:inline text-slate-300">•</span>
-                  <span>Aucune configuration complexe</span>
-                </div>
-                <p className="mt-3 text-sm font-medium text-slate-700">
-                  Votre premier tunnel peut être en ligne aujourd’hui.
-                </p>
-                <div className="mt-8 grid gap-3 sm:grid-cols-3">
-                  {proofStats.map((stat) => (
-                    <div key={stat.label} className="rounded-[20px] border border-slate-200/90 bg-white px-4 py-4 text-left shadow-[0_10px_22px_rgba(15,23,42,0.04)]">
-                      <p className="text-2xl font-semibold tracking-tight text-slate-950">{stat.value}</p>
-                      <p className="mt-1 text-sm leading-6 text-slate-600">{stat.label}</p>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-5 flex flex-wrap justify-center gap-3 lg:justify-start">
-                  {trustItems.map((item) => {
-                    const Icon = item.icon;
-
-                    return (
-                      <span
-                        key={item.label}
-                        className="inline-flex items-center gap-2 rounded-full border border-slate-200/90 bg-white px-3.5 py-2 text-sm text-slate-700 shadow-[0_6px_14px_rgba(15,23,42,0.03)]"
-                      >
-                        <Icon className="h-4 w-4 text-primary" />
-                        {item.label}
+                <div className="mt-6 space-y-3">
+                  <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-slate-600 lg:justify-start">
+                    {reassuranceItems.map((item) => (
+                      <span key={item} className="inline-flex items-center gap-2">
+                        <span className="h-1.5 w-1.5 rounded-full bg-primary/45" />
+                        <span>{item}</span>
                       </span>
-                    );
-                  })}
+                    ))}
+                  </div>
+                  <p className="text-sm font-medium text-slate-700">
+                    Votre premier tunnel peut être en ligne aujourd’hui
+                  </p>
                 </div>
               </div>
               <div className="mx-auto flex w-full max-w-[700px] justify-center lg:justify-end lg:self-start lg:pt-1">
@@ -243,27 +216,77 @@ export function LandingPage() {
                 </div>
               </div>
             </div>
+            <div className="mt-10 rounded-[24px] border border-slate-200/80 bg-white/80 px-6 py-4 text-center shadow-[0_12px_28px_rgba(15,23,42,0.04)]">
+              <p className="text-sm font-medium text-slate-700 md:text-base">
+                {positioningStatement}
+              </p>
+            </div>
           </div>
         </section>
 
-        <section id="proof" className="container section-shell">
-          <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
+        <section className="container section-shell pt-10">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Le coût actuel</p>
+            <h2 className="section-heading mt-4">
+              Pendant que vous échangez avec les mauvais prospects, les bons clients passent à côté.
+            </h2>
+          </div>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            {painPoints.map((painPoint) => (
+              <Card key={painPoint} className="h-full border-slate-200/80 bg-white/95">
+                <CardContent className="flex h-full flex-col p-7">
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary/5">
+                    <CheckCircle2 className="h-5 w-5 text-primary" />
+                  </span>
+                  <p className="mt-6 text-base font-medium leading-7 text-slate-900">{painPoint}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </section>
+
+        <section id="how-it-works" className="container section-shell pt-8">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Comment ça marche</p>
+            <h2 className="section-heading mt-4">
+              Un tunnel simple qui transforme une demande en opportunité réelle.
+            </h2>
+          </div>
+          <div className="mt-10 grid items-stretch gap-5 md:grid-cols-3">
+            {steps.map((step, index) => {
+              const Icon = step.icon;
+
+              return (
+                <Card key={step.title} className="h-full border-slate-200/80 bg-white/95 hover:shadow-[0_24px_44px_rgba(15,23,42,0.08)]">
+                  <CardContent className="flex h-full flex-col p-7">
+                    <div className="flex items-center justify-between">
+                      <span className="inline-flex rounded-full bg-secondary px-3 py-1 text-sm font-semibold text-accent">0{index + 1}</span>
+                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary/5">
+                        <Icon className="h-5 w-5 text-primary" />
+                      </span>
+                    </div>
+                    <h3 className="mt-8 text-xl font-semibold tracking-tight text-slate-950">{step.title}</h3>
+                    <p className="mt-3 text-sm leading-7 text-slate-600">{step.description}</p>
+                  </CardContent>
+                </Card>
+              );
+            })}
+          </div>
+        </section>
+
+        <section id="proof" className="container section-shell pt-8">
+          <div className="grid gap-8 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Preuves</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Preuve sociale</p>
               <h2 className="section-heading mt-4 max-w-lg">
-                Plus de bons prospects. Moins de temps perdu.
+                Plus de prospects qualifiés, plus d’appels utiles, moins de temps perdu.
               </h2>
-              <div className="mt-7 space-y-4">
-                {useCases.map((useCase) => (
-                  <div key={useCase} className="flex items-center gap-3 text-sm leading-7 text-slate-600">
-                    <BadgeCheck className="h-4 w-4 text-primary" />
-                    <span>{useCase}</span>
-                  </div>
-                ))}
-              </div>
+              <p className="section-copy mt-5 max-w-xl">
+                FlowCapture n’est pas un formulaire de plus. C’est un système qui fait avancer le bon prospect sans prospection manuelle.
+              </p>
             </div>
             <div className="space-y-5">
-              <div className="grid items-stretch gap-4 sm:grid-cols-3">
+              <div className="grid items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-3">
                 {proofStats.map((stat) => (
                   <Card key={stat.label} className="h-full border-slate-200/80 bg-white/95 hover:shadow-[0_22px_42px_rgba(15,23,42,0.08)]">
                     <CardContent className="p-6">
@@ -287,35 +310,6 @@ export function LandingPage() {
                 ))}
               </div>
             </div>
-          </div>
-        </section>
-
-        <section id="how-it-works" className="container section-shell">
-          <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Comment ça marche</p>
-            <h2 className="section-heading mt-4">
-              En 4 étapes, de la demande au client.
-            </h2>
-          </div>
-          <div className="mt-10 grid items-stretch gap-5 md:grid-cols-2 xl:grid-cols-4">
-            {steps.map((step, index) => {
-              const Icon = step.icon;
-
-              return (
-                <Card key={step.title} className="h-full border-slate-200/80 bg-white/95 hover:shadow-[0_24px_44px_rgba(15,23,42,0.08)]">
-                  <CardContent className="flex h-full flex-col p-7">
-                    <div className="flex items-center justify-between">
-                      <span className="inline-flex rounded-full bg-secondary px-3 py-1 text-sm font-semibold text-accent">0{index + 1}</span>
-                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary/5">
-                        <Icon className="h-5 w-5 text-primary" />
-                      </span>
-                    </div>
-                    <h3 className="mt-8 text-xl font-semibold tracking-tight text-slate-950">{step.title}</h3>
-                    <p className="mt-3 text-sm leading-7 text-slate-600">{step.description}</p>
-                  </CardContent>
-                </Card>
-              );
-            })}
           </div>
         </section>
 
@@ -435,13 +429,13 @@ export function LandingPage() {
             <CardContent className="flex flex-col items-start justify-between gap-8 p-8 sm:p-10 md:flex-row md:items-center md:p-12">
               <div className="max-w-2xl">
                 <p className="text-sm uppercase tracking-[0.2em] text-white/70">Dernière étape</p>
-                <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Prêt à transformer vos prospects en clients ?</h2>
+                <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Lancez votre tunnel et obtenez vos premiers clients gratuitement</h2>
                 <p className="mt-4 max-w-xl text-base leading-8 text-white/80">
-                  Lancez votre tunnel aujourd’hui, testez gratuitement et remplacez enfin les formulaires qui ne vendent pas.
+                  Sans carte bancaire. Résultats en quelques minutes.
                 </p>
               </div>
               <Button className="min-w-[250px] bg-white text-primary shadow-[0_18px_38px_rgba(255,255,255,0.18)] hover:bg-white/92" size="lg" asChild>
-                <Link href="/sign-up">Créer mon compte gratuitement</Link>
+                <Link href="/sign-up">Obtenez vos premiers leads gratuitement</Link>
               </Button>
             </CardContent>
           </Card>
