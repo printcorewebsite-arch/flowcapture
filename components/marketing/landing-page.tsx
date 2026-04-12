@@ -103,20 +103,20 @@ function ProductPreview() {
       </div>
 
       <div className="p-6">
-        <div className="grid gap-4 md:grid-cols-[0.9fr_1.18fr_0.9fr] md:items-stretch">
-          <div className="flex h-full min-h-[276px] flex-col justify-between rounded-[22px] border border-slate-200/70 bg-[#fcfbf8] px-5 py-6 shadow-[0_8px_18px_rgba(15,23,42,0.03)]">
+        <div className="grid gap-5 md:grid-cols-[0.82fr_1.24fr_0.82fr] md:items-stretch">
+          <div className="flex h-full min-h-[268px] flex-col justify-between rounded-[22px] border border-slate-200/60 bg-[#fcfbf8] px-5 py-6 shadow-[0_4px_12px_rgba(15,23,42,0.02)] opacity-[0.88]">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">Étape 1</p>
               <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-slate-950">Formulaire</p>
             </div>
-            <div className="space-y-3.5">
-              <div className="rounded-2xl border border-slate-200/75 bg-white px-4 py-3.5 text-sm text-slate-700">Nom complet</div>
-              <div className="rounded-2xl border border-slate-200/75 bg-white px-4 py-3.5 text-sm text-slate-700">Email professionnel</div>
-              <div className="rounded-2xl border border-primary/10 bg-primary/[0.055] px-4 py-3.5 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
+            <div className="space-y-3">
+              <div className="rounded-2xl border border-slate-200/65 bg-white/95 px-4 py-3 text-sm text-slate-600">Nom complet</div>
+              <div className="rounded-2xl border border-slate-200/65 bg-white/95 px-4 py-3 text-sm text-slate-600">Email professionnel</div>
+              <div className="rounded-2xl border border-primary/10 bg-primary/[0.05] px-4 py-3 text-sm font-medium text-primary/90">Budget : 3 000 - 10 000 EUR</div>
             </div>
           </div>
 
-          <div className="relative flex h-full min-h-[276px] flex-col justify-between rounded-[24px] bg-[linear-gradient(180deg,#0f5d9f_0%,#0b4f89_100%)] px-6 py-6 text-white shadow-[0_24px_44px_rgba(13,76,136,0.22)] ring-1 ring-white/10">
+          <div className="relative flex h-full min-h-[284px] flex-col justify-between rounded-[24px] bg-[linear-gradient(180deg,#0f5d9f_0%,#0b4f89_100%)] px-6 py-6 text-white shadow-[0_28px_54px_rgba(13,76,136,0.24)] ring-1 ring-white/10">
             <div className="absolute inset-x-8 top-0 h-px bg-white/20" />
             <div className="flex items-start justify-between gap-3">
               <div>
@@ -125,21 +125,21 @@ function ProductPreview() {
               </div>
               <span className="rounded-full bg-white/12 px-3 py-1 text-[11px] font-medium text-white/82">Automatique</span>
             </div>
-            <div className="mt-4 rounded-[22px] bg-white/11 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] backdrop-blur-[2px]">
-              <div className="flex h-full items-center justify-between gap-4">
-                <div className="flex min-w-0 flex-1 flex-col items-center text-center">
+            <div className="mt-5 rounded-[22px] bg-white/11 px-5 py-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] backdrop-blur-[2px]">
+              <div className="grid gap-4 text-center">
+                <div>
                   <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/55">Score</p>
-                  <p className="mt-3 text-[2.5rem] font-semibold leading-none tracking-tight text-white">9/10</p>
+                  <p className="mt-3 text-[2.9rem] font-semibold leading-none tracking-tight text-white">9/10</p>
                 </div>
-                <div className="h-14 w-px bg-white/14" />
-                <div className="flex min-w-0 flex-1 flex-col items-center text-center">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/55">Profil</p>
-                  <p className="mt-3 text-sm font-semibold leading-5 text-white">Budget validé</p>
-                </div>
-                <div className="h-14 w-px bg-white/14" />
-                <div className="flex min-w-0 flex-1 flex-col items-center text-center">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/55">Action</p>
-                  <p className="mt-3 text-sm font-semibold leading-5 text-white">Appel conseillé</p>
+                <div className="grid grid-cols-2 gap-3 border-t border-white/12 pt-4">
+                  <div className="rounded-2xl bg-slate-950/10 px-3 py-3">
+                    <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/52">Profil</p>
+                    <p className="mt-2 text-sm font-semibold leading-5 text-white">Budget validé</p>
+                  </div>
+                  <div className="rounded-2xl bg-slate-950/10 px-3 py-3">
+                    <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/52">Action</p>
+                    <p className="mt-2 text-sm font-semibold leading-5 text-white">Appel conseillé</p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -149,17 +149,17 @@ function ProductPreview() {
             </div>
           </div>
 
-          <div className="flex h-full min-h-[276px] flex-col justify-between rounded-[22px] border border-slate-200/70 bg-white px-5 py-6 shadow-[0_8px_18px_rgba(15,23,42,0.03)]">
+          <div className="flex h-full min-h-[268px] flex-col justify-between rounded-[22px] border border-slate-200/60 bg-white px-5 py-6 shadow-[0_4px_12px_rgba(15,23,42,0.02)] opacity-[0.88]">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">Étape 3</p>
               <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-slate-950">Conversion</p>
             </div>
-            <div className="space-y-3.5">
-              <div className="rounded-2xl border border-slate-200/75 bg-[#fbfaf7] px-4 py-3.5">
+            <div className="space-y-3">
+              <div className="rounded-2xl border border-slate-200/65 bg-[#fbfaf7] px-4 py-3">
                 <p className="text-sm font-medium text-slate-900">Appel de cadrage</p>
                 <p className="mt-1.5 text-xs text-slate-500">Redirection vers Calendly</p>
               </div>
-              <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/95 px-4 py-3.5">
+              <div className="rounded-2xl border border-emerald-200/75 bg-emerald-50/90 px-4 py-3">
                 <p className="text-sm font-medium text-emerald-900">Paiement d’audit</p>
                 <p className="mt-1.5 text-xs text-emerald-700">Ouverture du paiement Stripe</p>
               </div>
