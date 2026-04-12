@@ -190,13 +190,7 @@ export function LandingPage() {
                   Filtrez les demandes sérieuses, envoyez les bons profils vers un appel et déclenchez un paiement quand il faut.
                 </p>
                 <p className="mt-3 text-lg font-medium text-slate-900">
-                  Transformez plus de prospects en appels qualifiés sans perdre du temps.
-                </p>
-                <p className="mt-2 text-lg font-medium text-slate-900">
                   Moins de prospects inutiles. Plus de clients qualifiés.
-                </p>
-                <p className="mt-2 text-base font-medium text-slate-700">
-                  Filtrez vos prospects et concentrez-vous uniquement sur ceux qui sont prêts à acheter.
                 </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
                   <Button size="lg" className="sm:min-w-[250px]" asChild>
