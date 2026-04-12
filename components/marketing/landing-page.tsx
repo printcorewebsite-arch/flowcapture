@@ -95,7 +95,7 @@ function ProductPreview() {
       </div>
 
       <div className="p-5 sm:p-6">
-        <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_24px_minmax(0,1.15fr)_24px_minmax(0,1fr)] lg:items-stretch lg:gap-4">
+        <div className="grid gap-4 lg:grid-cols-[minmax(260px,1fr)_28px_minmax(300px,1.1fr)_28px_minmax(260px,1fr)] lg:items-stretch lg:gap-4">
           <div className="flex h-full flex-col rounded-[22px] border border-slate-200 bg-slate-50 p-5">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 1</p>
             <p className="mt-2 text-base font-semibold text-slate-950">Formulaire</p>
@@ -110,7 +110,7 @@ function ProductPreview() {
             <ArrowRight className="h-5 w-5" />
           </div>
 
-          <div className="flex h-full flex-col rounded-[20px] bg-primary px-4 py-3.5 text-white sm:px-5 sm:py-4">
+          <div className="flex h-full flex-col rounded-[20px] bg-primary px-5 py-5 text-white">
             <div className="flex items-center justify-between gap-3">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/62">Étape 2</p>
@@ -118,18 +118,25 @@ function ProductPreview() {
               </div>
               <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/78">Automatique</span>
             </div>
-            <div className="mt-5 grid gap-3 sm:grid-cols-3">
-              <div className="flex min-h-[108px] flex-col items-center justify-center rounded-[20px] bg-white/12 px-5 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-all duration-200 hover:bg-white/14">
-                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Score</p>
-                <p className="mt-2 text-[2.1rem] font-semibold leading-none tracking-tight text-white">9/10</p>
-              </div>
-              <div className="flex min-h-[108px] flex-col items-center justify-center rounded-[20px] bg-white/12 px-5 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-all duration-200 hover:bg-white/14">
-                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Profil</p>
-                <p className="mt-2 text-base font-semibold leading-6 text-white">Budget validé</p>
-              </div>
-              <div className="flex min-h-[108px] flex-col items-center justify-center rounded-[20px] bg-white/12 px-5 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-all duration-200 hover:bg-white/14">
-                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Action</p>
-                <p className="mt-2 text-base font-semibold leading-6 text-white">Appel conseillé</p>
+            <div className="mt-5 flex flex-1">
+              <div className="flex w-full min-h-[168px] flex-col justify-between rounded-[18px] bg-white/12 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Score</p>
+                    <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-tight text-white">9/10</p>
+                  </div>
+                  <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/80">Qualifié</span>
+                </div>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <div className="rounded-2xl bg-white/8 px-4 py-4">
+                    <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Profil</p>
+                    <p className="mt-2 text-base font-semibold text-white">Budget validé</p>
+                  </div>
+                  <div className="rounded-2xl bg-white/8 px-4 py-4">
+                    <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Action</p>
+                    <p className="mt-2 text-base font-semibold text-white">Appel conseillé</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
