@@ -22,20 +22,13 @@ export function PricingCard({
     <Card
       className={
         highlighted
-          ? "relative scale-[1.02] overflow-hidden border-primary/20 bg-white shadow-[0_34px_85px_rgba(13,76,136,0.18)]"
-          : "relative overflow-hidden border-slate-200/80 bg-white/92 shadow-[0_20px_48px_rgba(15,23,42,0.07)]"
+          ? "flex h-full flex-col overflow-hidden border-primary/25 bg-white shadow-[0_26px_60px_rgba(13,76,136,0.14)] lg:-translate-y-2"
+          : "flex h-full flex-col overflow-hidden border-slate-200/80 bg-white shadow-[0_18px_40px_rgba(15,23,42,0.06)]"
       }
     >
-      <div
-        className={
-          highlighted
-            ? "absolute inset-x-0 top-0 h-24 bg-[radial-gradient(circle_at_top,rgba(13,76,136,0.14),transparent_70%)]"
-            : "absolute inset-x-0 top-0 h-20 bg-[linear-gradient(180deg,rgba(248,250,252,0.9),transparent)]"
-        }
-      />
-      <CardHeader className="relative space-y-3 p-7">
+      <CardHeader className="space-y-3 p-7">
         {highlighted ? (
-          <div className="mb-3 inline-flex w-fit rounded-full bg-primary px-3 py-1 text-xs font-semibold text-white shadow-[0_10px_22px_rgba(13,76,136,0.22)]">
+          <div className="mb-3 inline-flex w-fit rounded-full bg-primary px-3 py-1 text-xs font-semibold text-white">
             Le plus populaire
           </div>
         ) : null}
@@ -46,21 +39,23 @@ export function PricingCard({
         </div>
         {microcopy ? <p className="text-xs font-medium uppercase tracking-[0.16em] text-primary">{microcopy}</p> : null}
       </CardHeader>
-      <CardContent className="space-y-6 p-7 pt-0">
+      <CardContent className="flex flex-1 flex-col justify-between gap-6 p-7 pt-0">
         <div className="space-y-3.5">
           {features.map((feature) => (
             <div key={feature} className="flex items-start gap-3 border-b border-slate-100 pb-3.5 text-sm text-slate-700 last:border-b-0 last:pb-0">
-              <span className="mt-0.5 inline-flex h-5 w-5 items-center justify-center rounded-full bg-emerald-50 shadow-[inset_0_1px_0_rgba(255,255,255,0.9)]">
+              <span className="mt-0.5 inline-flex h-5 w-5 items-center justify-center rounded-full bg-emerald-50">
                 <Check className="h-3.5 w-3.5 text-accent" />
               </span>
               <span className="leading-6">{feature}</span>
             </div>
           ))}
         </div>
-        <Button asChild className="mt-2 w-full">
-          <Link href="/sign-up">Choisir {name}</Link>
-        </Button>
-        <p className="text-center text-xs text-muted-foreground">Sans engagement. Upgrade a tout moment.</p>
+        <div className="space-y-3">
+          <Button asChild className="w-full">
+            <Link href="/sign-up">Choisir {name}</Link>
+          </Button>
+          <p className="text-center text-xs text-muted-foreground">Sans engagement. Changement d offre a tout moment.</p>
+        </div>
       </CardContent>
     </Card>
   );

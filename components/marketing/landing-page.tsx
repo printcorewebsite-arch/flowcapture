@@ -15,8 +15,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 const proofStats = [
-  { value: "+32%", label: "de leads qualifies en moyenne" },
-  { value: "2x", label: "plus de calls reserves sur les bons profils" },
+  { value: "+32%", label: "de prospects qualifies en moyenne" },
+  { value: "2x", label: "plus d appels reserves sur les bons profils" },
   { value: "-6h", label: "de relances manuelles par semaine" },
 ];
 
@@ -77,33 +77,31 @@ const useCases = [
 
 function ProductPreview() {
   return (
-    <div className="relative overflow-hidden rounded-[38px] border border-slate-200/90 bg-white shadow-[0_40px_110px_rgba(15,23,42,0.13)]">
-      <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-r from-[#f5e7cf] via-[#f8f1e7] to-[#d8eadf]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,76,136,0.06),transparent_32%)]" />
-      <div className="absolute -right-10 top-20 h-28 w-28 rounded-full bg-[rgba(13,76,136,0.08)] blur-3xl" />
-      <div className="absolute -left-10 bottom-16 h-28 w-28 rounded-full bg-[rgba(16,185,129,0.08)] blur-3xl" />
-      <div className="relative p-5 sm:p-7">
-        <div className="flex items-center justify-between rounded-[28px] border border-slate-200/80 bg-[#fffdf9] px-4 py-3 shadow-[0_14px_34px_rgba(15,23,42,0.05)]">
+    <div className="overflow-hidden rounded-[32px] border border-slate-200 bg-white shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+      <div className="border-b border-slate-200 bg-slate-50 px-5 py-4 sm:px-6">
+        <div className="flex items-center justify-between rounded-[22px] border border-slate-200 bg-white px-4 py-3">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Tunnel live</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Tunnel actif</p>
             <h3 className="mt-1 text-lg font-semibold tracking-tight text-slate-950">Audit croissance B2B</h3>
           </div>
           <Badge className="bg-emerald-100 text-emerald-900">Publie</Badge>
         </div>
+      </div>
 
-        <div className="mt-6 grid gap-4 lg:grid-cols-[0.95fr_1.05fr]">
-          <div className="rounded-[30px] border border-slate-200/80 bg-slate-50/80 p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.9)] sm:p-5">
+      <div className="p-5 sm:p-6">
+        <div className="grid gap-4 lg:grid-cols-[0.95fr_1.05fr]">
+          <div className="rounded-[24px] border border-slate-200 bg-slate-50 p-4 sm:p-5">
             <p className="text-sm font-semibold text-slate-900">Formulaire</p>
             <div className="mt-4 space-y-3">
-              <div className="rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_12px_28px_rgba(15,23,42,0.045)]">
+              <div className="rounded-2xl border border-slate-200 bg-white p-4">
                 <p className="text-sm font-medium text-slate-800">Votre nom</p>
                 <div className="mt-3 h-10 rounded-xl border border-slate-200/80 bg-slate-50" />
               </div>
-              <div className="rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_12px_28px_rgba(15,23,42,0.045)]">
+              <div className="rounded-2xl border border-slate-200 bg-white p-4">
                 <p className="text-sm font-medium text-slate-800">Email pro</p>
                 <div className="mt-3 h-10 rounded-xl border border-slate-200/80 bg-slate-50" />
               </div>
-              <div className="rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_12px_28px_rgba(15,23,42,0.045)]">
+              <div className="rounded-2xl border border-slate-200 bg-white p-4">
                 <p className="text-sm font-medium text-slate-800">Budget disponible</p>
                 <div className="mt-3 grid gap-2">
                   <div className="rounded-xl border border-slate-200/80 bg-slate-50 px-3 py-2 text-xs text-slate-700">1000 - 3000 EUR</div>
@@ -114,28 +112,28 @@ function ProductPreview() {
           </div>
 
           <div className="space-y-4">
-            <div className="rounded-[30px] bg-primary p-5 text-white shadow-[0_28px_60px_rgba(13,76,136,0.28)] sm:p-6">
+            <div className="rounded-[24px] bg-primary p-5 text-white sm:p-6">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/70">Qualification</p>
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
-                <div className="rounded-2xl border border-white/10 bg-white/10 p-4 backdrop-blur-sm">
+                <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
                   <p className="text-xs text-white/70">Score</p>
                   <p className="mt-2 text-3xl font-semibold">9/10</p>
                 </div>
-                <div className="rounded-2xl border border-white/10 bg-white/10 p-4 backdrop-blur-sm">
+                <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
                   <p className="text-xs text-white/70">Tag</p>
-                  <p className="mt-2 text-lg font-semibold">budget-fit</p>
+                  <p className="mt-2 text-lg font-semibold">budget valide</p>
                 </div>
-                <div className="rounded-2xl border border-white/10 bg-white/10 p-4 backdrop-blur-sm">
+                <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
                   <p className="text-xs text-white/70">Action</p>
                   <p className="mt-2 text-lg font-semibold">Calendly</p>
                 </div>
               </div>
             </div>
 
-            <div className="rounded-[30px] border border-slate-200/80 bg-[#fffdf9] p-5 shadow-[0_20px_45px_rgba(15,23,42,0.06)] sm:p-6">
-              <div className="flex items-center justify-between">
+            <div className="rounded-[24px] border border-slate-200 bg-[#fffdf9] p-5 sm:p-6">
+              <div className="flex items-center justify-between gap-3">
                 <div>
-                  <p className="text-sm font-semibold text-slate-900">Dashboard leads</p>
+                  <p className="text-sm font-semibold text-slate-900">Tableau de bord prospects</p>
                   <p className="text-sm text-muted-foreground">Vue simple pour traiter vite</p>
                 </div>
                 <Badge className="bg-slate-100 text-slate-700">3 nouveaux</Badge>
@@ -146,7 +144,7 @@ function ProductPreview() {
                   { name: "Thomas Leroy", status: "A rappeler", value: "Call recommande" },
                   { name: "Julie Martin", status: "Nouveau", value: "Formulaire recu" },
                 ].map((lead) => (
-                  <div key={lead.name} className="flex items-center justify-between rounded-2xl border border-slate-200/80 bg-white px-4 py-3 shadow-[0_10px_24px_rgba(15,23,42,0.04)]">
+                  <div key={lead.name} className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3">
                     <div>
                       <p className="text-sm font-medium text-slate-900">{lead.name}</p>
                       <p className="text-xs text-muted-foreground">{lead.value}</p>
@@ -170,61 +168,48 @@ export function LandingPage() {
     <div className="min-h-screen bg-[#fcfaf7] text-slate-950">
       <MarketingNavbar />
       <main>
-        <section className="relative overflow-hidden border-b border-slate-200/80 bg-[radial-gradient(circle_at_top,#f7ead2_0%,#fcfaf7_48%,#fcfaf7_100%)]">
-          <div className="grid-bg absolute inset-0 opacity-30" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_16%_20%,rgba(13,76,136,0.09),transparent_24%),radial-gradient(circle_at_85%_18%,rgba(16,185,129,0.09),transparent_22%)]" />
-          <div className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-white/70 to-transparent" />
+        <section className="border-b border-slate-200/80 bg-[linear-gradient(180deg,#f9f4ea_0%,#fcfaf7_44%,#fcfaf7_100%)]">
           <div className="container relative section-shell pt-14 md:pt-20">
-            <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-16">
-              <div className="relative max-w-[560px] text-center lg:text-left">
-                <div className="absolute -left-8 top-4 hidden h-20 w-20 rounded-full border border-white/70 bg-white/45 blur-2xl lg:block" />
-                <Badge className="border border-white/70 bg-white/92 px-4 py-1.5 text-slate-700 shadow-[0_12px_26px_rgba(15,23,42,0.05)]">
+            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+              <div className="mx-auto max-w-[560px] text-center lg:mx-0 lg:text-left">
+                <Badge className="border border-slate-200 bg-white px-4 py-1.5 text-slate-700">
                   Pour freelancers, consultants et agences
                 </Badge>
-                <h1 className="mt-7 text-balance text-[2.85rem] font-semibold tracking-[-0.04em] text-slate-950 sm:text-[3.5rem] md:text-[4.35rem] md:leading-[0.97]">
+                <h1 className="mt-7 text-balance text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl md:text-6xl md:leading-[1.02]">
                   Creez des formulaires qui convertissent en clients
                 </h1>
-                <p className="mt-6 max-w-[52ch] text-lg leading-8 text-slate-600 md:text-[1.3rem] md:leading-9">
+                <p className="mt-6 max-w-[52ch] text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
                   Creez un tunnel simple: formulaire, qualification automatique, redirection vers un appel ou paiement Stripe.
                   Moins d allers-retours, plus de prospects qui avancent.
                 </p>
-                <div className="mt-10 flex flex-col items-stretch gap-4 sm:flex-row sm:justify-center lg:justify-start">
-                  <Button size="lg" className="min-w-[250px]" asChild>
+                <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
+                  <Button size="lg" className="sm:min-w-[250px]" asChild>
                     <Link href="/sign-up">
                       Creer mon tunnel gratuitement
                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
-                  <Button variant="outline" size="lg" className="min-w-[190px]" asChild>
+                  <Button variant="outline" size="lg" className="sm:min-w-[190px]" asChild>
                     <Link href="/f/audit-growth-call">Voir une demo</Link>
                   </Button>
                 </div>
-                <div className="mt-9 flex flex-wrap justify-center gap-3 text-sm text-muted-foreground lg:justify-start">
-                  <span className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/92 px-3.5 py-2.5 shadow-[0_12px_28px_rgba(15,23,42,0.05)]">
+                <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm text-muted-foreground lg:justify-start">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
                     <CheckCircle2 className="h-4 w-4 text-accent" />
                     Lance en moins d une heure
                   </span>
-                  <span className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/92 px-3.5 py-2.5 shadow-[0_12px_28px_rgba(15,23,42,0.05)]">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
                     <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Leads mieux qualifies
+                    Prospects mieux qualifies
                   </span>
-                  <span className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/92 px-3.5 py-2.5 shadow-[0_12px_28px_rgba(15,23,42,0.05)]">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
                     <CheckCircle2 className="h-4 w-4 text-accent" />
                     Stripe integre
                   </span>
                 </div>
               </div>
-              <div className="relative mx-auto w-full max-w-[720px] lg:max-w-none">
-                <div className="absolute inset-0 scale-[1.02] rounded-[40px] bg-white/55 blur-2xl" />
-                <div className="absolute -right-4 top-10 hidden rounded-full border border-white/70 bg-white/85 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-600 shadow-[0_14px_30px_rgba(15,23,42,0.08)] lg:inline-flex">
-                  Qualification auto
-                </div>
-                <div className="absolute -left-6 bottom-10 hidden rounded-full border border-white/70 bg-white/85 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-600 shadow-[0_14px_30px_rgba(15,23,42,0.08)] lg:inline-flex">
-                  Paiement integre
-                </div>
-                <div className="relative">
-                  <ProductPreview />
-                </div>
+              <div className="mx-auto w-full max-w-[720px]">
+                <ProductPreview />
               </div>
             </div>
           </div>
@@ -233,9 +218,9 @@ export function LandingPage() {
         <section id="proof" className="container section-shell">
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Preuve</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Preuves</p>
               <h2 className="section-heading mt-4 max-w-lg">
-                Plus de bons leads. Moins de temps perdu.
+                Plus de bons prospects. Moins de temps perdu.
               </h2>
               <div className="mt-7 space-y-4">
                 {useCases.map((useCase) => (
@@ -331,7 +316,7 @@ export function LandingPage() {
 
         <section id="demo" className="container section-shell">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Demo produit</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Apercu produit</p>
             <h2 className="section-heading mt-4">
               Voyez exactement ce que vos prospects verront.
             </h2>
@@ -354,7 +339,7 @@ export function LandingPage() {
 
         <section id="pricing" className="container section-shell">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Pricing</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Tarifs</p>
             <h2 className="section-heading mt-4">
               Commencez gratuitement. Passez payant quand ca convertit.
             </h2>
@@ -362,16 +347,13 @@ export function LandingPage() {
               Testez sans risque, gardez ce qui rapporte, upgradez quand vous avez plus de volume.
             </p>
           </div>
-          <div className="relative mt-12">
-            <div className="absolute inset-0 hidden rounded-[40px] bg-[linear-gradient(180deg,rgba(255,255,255,0.7),rgba(248,250,252,0.35))] lg:block" />
-            <div className="grid-bg-soft absolute inset-0 hidden rounded-[40px] opacity-60 lg:block" />
-            <div className="relative grid items-stretch gap-6 lg:grid-cols-3 lg:gap-5">
+          <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
             <PricingCard
-              name="Free"
+              name="Gratuit"
               price="0 EUR"
               description="Pour tester votre premier tunnel de capture."
               microcopy="Ideal pour valider votre offre"
-              features={["1 formulaire", "20 reponses / mois", "Branding visible", "Lien Calendly"]}
+              features={["1 formulaire", "20 reponses / mois", "Marque FlowCapture visible", "Lien Calendly"]}
             />
             <PricingCard
               name="Pro"
@@ -389,19 +371,18 @@ export function LandingPage() {
               highlighted
             />
             <PricingCard
-              name="Business"
+              name="Equipe"
               price="149 EUR"
-              description="Pour agences et equipes qui traitent plus de leads et plus de volume."
+              description="Pour agences et equipes qui traitent plus de prospects et plus de volume."
               microcopy="Pour industrialiser votre acquisition"
               features={[
                 "50 formulaires",
                 "5000 reponses / mois",
                 "Membres equipe",
                 "Priorite support",
-                "Analytics prets",
+                "Analyses pretes",
               ]}
             />
-            </div>
           </div>
         </section>
 
