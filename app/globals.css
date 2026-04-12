@@ -28,6 +28,10 @@ html {
   scroll-behavior: smooth;
 }
 
+body::selection {
+  background: rgba(13, 76, 136, 0.16);
+}
+
 body {
   @apply bg-background text-foreground antialiased;
   font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -38,4 +42,16 @@ body {
     linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
   background-size: 48px 48px;
+}
+
+.section-shell {
+  @apply py-20 md:py-24;
+}
+
+.section-heading {
+  @apply text-3xl font-semibold tracking-tight text-slate-950 md:text-5xl;
+}
+
+.section-copy {
+  @apply text-base leading-8 text-slate-600 md:text-lg;
 }
