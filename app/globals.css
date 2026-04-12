@@ -44,6 +44,13 @@ body {
   background-size: 48px 48px;
 }
 
+.grid-bg-soft {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
 .section-shell {
   @apply py-20 md:py-24;
 }
