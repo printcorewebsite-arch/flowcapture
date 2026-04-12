@@ -72,9 +72,9 @@ const testimonials = [
 ];
 
 const useCases = [
-  "Freelance : filtrer les prospects avant l’appel",
-  "Agence : standardiser le brief entrant",
-  "Consultant : vendre un audit avant l’appel",
+  "Un freelance filtre ses leads et ne garde que les clients sérieux.",
+  "Une agence qualifie avant appel et évite les allers-retours inutiles.",
+  "Un consultant vend son audit avant même le premier échange.",
 ];
 
 const comparisonItems = [
@@ -176,7 +176,7 @@ export function LandingPage() {
             <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.02fr)] lg:gap-10 xl:gap-12">
               <div className="mx-auto max-w-[560px] text-center lg:mx-0 lg:text-left">
                 <Badge className="border border-slate-200 bg-white px-4 py-1.5 text-slate-700">
-                  Pour freelances, consultants et agences
+                  Pour freelances, agences et consultants qui vendent des services
                 </Badge>
                 <h1 className="mt-7 text-balance text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl md:text-6xl md:leading-[1.02]">
                   Transformez vos prospects en appels ou paiements automatiquement
@@ -185,6 +185,9 @@ export function LandingPage() {
                   Filtrez les demandes sérieuses, envoyez les bons profils vers un appel et déclenchez un paiement quand il faut.
                 </p>
                 <p className="mt-3 text-lg font-medium text-slate-900">
+                  Transformez plus de prospects en appels qualifiés sans perdre du temps.
+                </p>
+                <p className="mt-2 text-lg font-medium text-slate-900">
                   Moins de prospects inutiles. Plus de clients qualifiés.
                 </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
@@ -201,9 +204,9 @@ export function LandingPage() {
                 <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-600 lg:justify-start">
                   <span>Sans carte bancaire</span>
                   <span className="hidden sm:inline text-slate-300">•</span>
-                  <span>Premier tunnel en quelques minutes</span>
+                  <span>Créer un premier tunnel en 2 minutes</span>
                   <span className="hidden sm:inline text-slate-300">•</span>
-                  <span>Pour freelances et agences</span>
+                  <span>Pour freelances, agences et consultants</span>
                 </div>
                 <div className="mt-8 grid gap-3 sm:grid-cols-3">
                   {proofStats.map((stat) => (
@@ -392,7 +395,7 @@ export function LandingPage() {
             <PricingCard
               name="Pro"
               price="49 EUR"
-              decisionLabel="Pour vendre plus vite en solo"
+              decisionLabel="Recommandé pour commencer à vendre"
               description="Pour freelances, consultants et indépendants qui veulent vendre plus vite."
               microcopy="Le meilleur ratio simplicité / revenu"
               features={[
@@ -408,7 +411,7 @@ export function LandingPage() {
             <PricingCard
               name="Équipe"
               price="149 EUR"
-              decisionLabel="Pour structurer et scaler l’acquisition"
+              decisionLabel="À choisir quand vous traitez du volume en équipe"
               description="Pour agences et équipes qui traitent plus de prospects et plus de volume."
               microcopy="Pour industrialiser votre acquisition"
               features={[
