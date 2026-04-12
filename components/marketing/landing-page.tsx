@@ -91,7 +91,7 @@ const trustItems = [
 
 function ProductPreview() {
   return (
-    <div className="overflow-hidden rounded-[26px] border border-slate-200/90 bg-white shadow-[0_22px_48px_rgba(15,23,42,0.08)]">
+    <div className="overflow-hidden rounded-[26px] border border-slate-200/90 bg-white shadow-[0_24px_56px_rgba(15,23,42,0.08)]">
       <div className="border-b border-slate-200/80 bg-[#f7f2ea] px-6 py-5">
         <div className="flex items-center justify-between rounded-[20px] border border-slate-200/80 bg-white px-5 py-4 shadow-[0_12px_28px_rgba(15,23,42,0.04)]">
           <div>
@@ -103,58 +103,63 @@ function ProductPreview() {
       </div>
 
       <div className="p-6">
-        <div className="grid gap-5 md:grid-cols-3 md:items-stretch">
-          <div className="flex h-full min-h-[280px] flex-col justify-between rounded-[22px] border border-slate-200/80 bg-white px-5 py-6 shadow-[0_10px_24px_rgba(15,23,42,0.04)]">
+        <div className="grid gap-4 md:grid-cols-[0.9fr_1.18fr_0.9fr] md:items-stretch">
+          <div className="flex h-full min-h-[276px] flex-col justify-between rounded-[22px] border border-slate-200/70 bg-[#fcfbf8] px-5 py-6 shadow-[0_8px_18px_rgba(15,23,42,0.03)]">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">Étape 1</p>
               <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-slate-950">Formulaire</p>
             </div>
             <div className="space-y-3.5">
-              <div className="rounded-2xl border border-slate-200/80 bg-[#fdfcf9] px-4 py-3.5 text-sm text-slate-700">Nom complet</div>
-              <div className="rounded-2xl border border-slate-200/80 bg-[#fdfcf9] px-4 py-3.5 text-sm text-slate-700">Email professionnel</div>
-              <div className="rounded-2xl border border-primary/10 bg-primary/[0.06] px-4 py-3.5 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
+              <div className="rounded-2xl border border-slate-200/75 bg-white px-4 py-3.5 text-sm text-slate-700">Nom complet</div>
+              <div className="rounded-2xl border border-slate-200/75 bg-white px-4 py-3.5 text-sm text-slate-700">Email professionnel</div>
+              <div className="rounded-2xl border border-primary/10 bg-primary/[0.055] px-4 py-3.5 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
             </div>
           </div>
 
-          <div className="flex h-full min-h-[280px] flex-col justify-between rounded-[22px] bg-primary px-5 py-6 text-white shadow-[0_18px_36px_rgba(13,76,136,0.18)]">
+          <div className="relative flex h-full min-h-[276px] flex-col justify-between rounded-[24px] bg-[linear-gradient(180deg,#0f5d9f_0%,#0b4f89_100%)] px-6 py-6 text-white shadow-[0_24px_44px_rgba(13,76,136,0.22)] ring-1 ring-white/10">
+            <div className="absolute inset-x-8 top-0 h-px bg-white/20" />
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-white/56">Étape 2</p>
-                <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-white">Qualification</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-white/54">Étape 2</p>
+                <p className="mt-2.5 text-[1.12rem] font-semibold tracking-tight text-white">Qualification</p>
               </div>
-              <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/78">Automatique</span>
+              <span className="rounded-full bg-white/12 px-3 py-1 text-[11px] font-medium text-white/82">Automatique</span>
             </div>
-            <div className="rounded-[20px] bg-white/12 px-4 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+            <div className="mt-4 rounded-[22px] bg-white/11 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] backdrop-blur-[2px]">
               <div className="flex h-full items-center justify-between gap-4">
                 <div className="flex min-w-0 flex-1 flex-col items-center text-center">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/56">Score</p>
-                  <p className="mt-2.5 text-[2.15rem] font-semibold leading-none tracking-tight text-white">9/10</p>
+                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/55">Score</p>
+                  <p className="mt-3 text-[2.5rem] font-semibold leading-none tracking-tight text-white">9/10</p>
                 </div>
-                <div className="h-12 w-px bg-white/14" />
+                <div className="h-14 w-px bg-white/14" />
                 <div className="flex min-w-0 flex-1 flex-col items-center text-center">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/56">Profil</p>
-                  <p className="mt-2.5 text-sm font-semibold leading-5 text-white">Budget validé</p>
+                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/55">Profil</p>
+                  <p className="mt-3 text-sm font-semibold leading-5 text-white">Budget validé</p>
                 </div>
-                <div className="h-12 w-px bg-white/14" />
+                <div className="h-14 w-px bg-white/14" />
                 <div className="flex min-w-0 flex-1 flex-col items-center text-center">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/56">Action</p>
-                  <p className="mt-2.5 text-sm font-semibold leading-5 text-white">Appel conseillé</p>
+                  <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-white/55">Action</p>
+                  <p className="mt-3 text-sm font-semibold leading-5 text-white">Appel conseillé</p>
                 </div>
               </div>
+            </div>
+            <div className="mt-5 rounded-2xl border border-white/10 bg-slate-950/10 px-4 py-3 text-center">
+              <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-white/58">Décision</p>
+              <p className="mt-2 text-sm font-semibold text-white">Prospect prêt à réserver un appel</p>
             </div>
           </div>
 
-          <div className="flex h-full min-h-[280px] flex-col justify-between rounded-[22px] border border-slate-200/80 bg-[#fffdf9] px-5 py-6 shadow-[0_10px_24px_rgba(15,23,42,0.04)]">
+          <div className="flex h-full min-h-[276px] flex-col justify-between rounded-[22px] border border-slate-200/70 bg-white px-5 py-6 shadow-[0_8px_18px_rgba(15,23,42,0.03)]">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">Étape 3</p>
               <p className="mt-2.5 text-[1.05rem] font-semibold tracking-tight text-slate-950">Conversion</p>
             </div>
             <div className="space-y-3.5">
-              <div className="rounded-2xl border border-slate-200/80 bg-white px-4 py-3.5">
+              <div className="rounded-2xl border border-slate-200/75 bg-[#fbfaf7] px-4 py-3.5">
                 <p className="text-sm font-medium text-slate-900">Appel de cadrage</p>
                 <p className="mt-1.5 text-xs text-slate-500">Redirection vers Calendly</p>
               </div>
-              <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/90 px-4 py-3.5">
+              <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/95 px-4 py-3.5">
                 <p className="text-sm font-medium text-emerald-900">Paiement d’audit</p>
                 <p className="mt-1.5 text-xs text-emerald-700">Ouverture du paiement Stripe</p>
               </div>
