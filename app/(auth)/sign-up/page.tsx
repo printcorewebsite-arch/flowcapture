@@ -12,24 +12,15 @@ export default async function SignUpPage({
   const params = await searchParams;
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#fcfaf7] px-4 py-16">
-      <Card className="w-full max-w-lg">
+      <Card className="w-full max-w-md">
         <CardHeader>
           <Logo />
-          <CardTitle className="pt-6 text-3xl">Creer FlowCapture</CardTitle>
+          <CardTitle className="pt-6 text-3xl">Creer votre compte</CardTitle>
         </CardHeader>
         <CardContent>
+          <p className="mb-6 text-sm text-muted-foreground">Creez votre premier tunnel en moins de 2 minutes.</p>
           {params.error ? <p className="mb-4 text-sm text-red-600">Impossible de creer le compte avec ces informations.</p> : null}
           <form action="/api/register" method="post" className="space-y-4">
-            <div className="grid gap-4 md:grid-cols-2">
-              <div>
-                <label className="mb-2 block text-sm font-medium">Nom</label>
-                <Input name="name" required />
-              </div>
-              <div>
-                <label className="mb-2 block text-sm font-medium">Nom du workspace</label>
-                <Input name="workspaceName" required />
-              </div>
-            </div>
             <div>
               <label className="mb-2 block text-sm font-medium">Email</label>
               <Input name="email" type="email" required />
@@ -38,7 +29,8 @@ export default async function SignUpPage({
               <label className="mb-2 block text-sm font-medium">Mot de passe</label>
               <Input name="password" type="password" required minLength={8} />
             </div>
-            <Button className="w-full">Creer mon compte</Button>
+            <Button className="w-full">Creer mon tunnel gratuitement</Button>
+            <p className="text-center text-xs text-muted-foreground">Gratuit, sans carte bancaire</p>
           </form>
           <p className="mt-6 text-sm text-muted-foreground">
             Deja inscrit ?{" "}

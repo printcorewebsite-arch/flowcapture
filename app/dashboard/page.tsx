@@ -51,12 +51,19 @@ export default async function DashboardPage() {
             <p className="text-sm text-muted-foreground">{forms.length} formulaires actifs dans votre tunnel de capture</p>
           </div>
         </div>
-        <Button asChild>
-          <Link href="/dashboard/forms/new">
-            <Plus className="mr-2 h-4 w-4" />
-            Nouveau formulaire
-          </Link>
-        </Button>
+        <div className="flex gap-3">
+          {forms.length === 0 ? (
+            <Button variant="outline" asChild>
+              <Link href="/onboarding">Templates rapides</Link>
+            </Button>
+          ) : null}
+          <Button asChild>
+            <Link href="/dashboard/forms/new">
+              <Plus className="mr-2 h-4 w-4" />
+              Nouveau formulaire
+            </Link>
+          </Button>
+        </div>
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
@@ -102,8 +109,14 @@ export default async function DashboardPage() {
           </CardHeader>
           <CardContent className="space-y-4">
             {forms.length === 0 ? (
-              <div className="rounded-[24px] border border-dashed p-8 text-center text-muted-foreground">
-                Aucun formulaire pour l instant.
+              <div className="rounded-[24px] border border-dashed p-8 text-center">
+                <p className="text-lg font-semibold">Creez votre premier formulaire</p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Lancez un premier tunnel simple pour commencer a capter, qualifier et convertir vos leads.
+                </p>
+                <Button className="mt-5" asChild>
+                  <Link href="/onboarding">Creer mon premier formulaire</Link>
+                </Button>
               </div>
             ) : (
               forms.map((form) => (

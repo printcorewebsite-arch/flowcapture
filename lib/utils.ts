@@ -56,3 +56,23 @@ export function parseJsonArray(value: unknown): string[] {
 
   return [];
 }
+
+export function deriveWorkspaceIdentity(email: string) {
+  const localPart = email.split("@")[0] ?? "workspace";
+  const cleaned = localPart
+    .replace(/[._-]+/g, " ")
+    .trim()
+    .slice(0, 40);
+
+  const humanName =
+    cleaned
+      .split(" ")
+      .filter(Boolean)
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join(" ") || "Nouveau compte";
+
+  return {
+    name: humanName,
+    workspaceName: `${humanName} Studio`,
+  };
+}
