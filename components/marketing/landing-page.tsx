@@ -72,9 +72,9 @@ const testimonials = [
 ];
 
 const useCases = [
-  "Un freelance filtre ses leads et ne garde que les clients sérieux.",
-  "Une agence qualifie avant appel et évite les allers-retours inutiles.",
-  "Un consultant vend son audit avant même le premier échange.",
+  "Un freelance évite les clients non sérieux et ne perd plus de temps en appels inutiles.",
+  "Une agence qualifie avant appel, cadre le besoin plus vite et réduit les allers-retours.",
+  "Un consultant vend son audit avant même le premier échange et démarre avec des prospects engagés.",
 ];
 
 const comparisonItems = [
@@ -190,6 +190,9 @@ export function LandingPage() {
                 <p className="mt-2 text-lg font-medium text-slate-900">
                   Moins de prospects inutiles. Plus de clients qualifiés.
                 </p>
+                <p className="mt-2 text-base font-medium text-slate-700">
+                  Filtrez vos prospects et concentrez-vous uniquement sur ceux qui sont prêts à acheter.
+                </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
                   <Button size="lg" className="sm:min-w-[250px]" asChild>
                     <Link href="/sign-up">
@@ -204,10 +207,13 @@ export function LandingPage() {
                 <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-600 lg:justify-start">
                   <span>Sans carte bancaire</span>
                   <span className="hidden sm:inline text-slate-300">•</span>
-                  <span>Créer un premier tunnel en 2 minutes</span>
+                  <span>Premier tunnel prêt en moins de 2 minutes</span>
                   <span className="hidden sm:inline text-slate-300">•</span>
-                  <span>Pour freelances, agences et consultants</span>
+                  <span>Aucune configuration complexe</span>
                 </div>
+                <p className="mt-3 text-sm font-medium text-slate-700">
+                  Votre premier tunnel peut être en ligne aujourd’hui.
+                </p>
                 <div className="mt-8 grid gap-3 sm:grid-cols-3">
                   {proofStats.map((stat) => (
                     <div key={stat.label} className="rounded-[20px] border border-slate-200/90 bg-white px-4 py-4 text-left shadow-[0_10px_22px_rgba(15,23,42,0.04)]">
