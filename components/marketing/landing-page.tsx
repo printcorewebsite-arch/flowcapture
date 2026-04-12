@@ -95,22 +95,22 @@ function ProductPreview() {
       </div>
 
       <div className="p-5 sm:p-6">
-        <div className="grid gap-4 lg:grid-cols-[1fr_auto_1.08fr_auto_0.92fr] lg:items-center lg:gap-3">
-          <div className="rounded-[22px] border border-slate-200 bg-slate-50 p-4">
+        <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_24px_minmax(0,1.15fr)_24px_minmax(0,1fr)] lg:items-stretch lg:gap-4">
+          <div className="flex h-full flex-col rounded-[22px] border border-slate-200 bg-slate-50 p-5">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 1</p>
             <p className="mt-2 text-base font-semibold text-slate-950">Formulaire</p>
-            <div className="mt-4 space-y-2.5">
+            <div className="mt-4 space-y-3">
               <div className="rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm text-slate-700">Nom complet</div>
               <div className="rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm text-slate-700">Email professionnel</div>
               <div className="rounded-xl border border-primary/20 bg-primary/5 px-3 py-3 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
             </div>
           </div>
 
-          <div className="hidden lg:flex items-center justify-center text-slate-300">
+          <div className="hidden lg:flex h-full items-center justify-center text-slate-300">
             <ArrowRight className="h-5 w-5" />
           </div>
 
-          <div className="rounded-[20px] bg-primary px-4 py-3.5 text-white sm:px-5 sm:py-4">
+          <div className="flex h-full flex-col rounded-[20px] bg-primary px-4 py-3.5 text-white sm:px-5 sm:py-4">
             <div className="flex items-center justify-between gap-3">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/62">Étape 2</p>
@@ -134,11 +134,11 @@ function ProductPreview() {
             </div>
           </div>
 
-          <div className="hidden lg:flex items-center justify-center text-slate-300">
+          <div className="hidden lg:flex h-full items-center justify-center text-slate-300">
             <ArrowRight className="h-5 w-5" />
           </div>
 
-          <div className="rounded-[22px] border border-slate-200 bg-[#fffdf9] p-4">
+          <div className="flex h-full flex-col rounded-[22px] border border-slate-200 bg-[#fffdf9] p-5">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 3</p>
             <p className="mt-2 text-base font-semibold text-slate-950">Conversion</p>
             <div className="mt-4 space-y-3">
