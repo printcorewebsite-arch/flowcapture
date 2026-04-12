@@ -75,9 +75,15 @@ const useCases = [
   "Consultant : vendre un audit avant l’appel",
 ];
 
+const comparisonItems = [
+  { tool: "Typeform", role: "collecte" },
+  { tool: "Calendly", role: "prise de rendez-vous" },
+  { tool: "FlowCapture", role: "qualification + redirection + paiement" },
+];
+
 function ProductPreview() {
   return (
-    <div className="overflow-hidden rounded-[30px] border border-slate-200 bg-white shadow-[0_22px_54px_rgba(15,23,42,0.08)]">
+    <div className="overflow-hidden rounded-[24px] border border-slate-200 bg-white shadow-[0_16px_36px_rgba(15,23,42,0.06)]">
       <div className="border-b border-slate-200 bg-slate-50 px-5 py-4 sm:px-6">
         <div className="flex items-center justify-between rounded-[22px] border border-slate-200 bg-white px-4 py-3">
           <div>
@@ -89,71 +95,60 @@ function ProductPreview() {
       </div>
 
       <div className="p-5 sm:p-6">
-        <div className="grid items-start gap-4 lg:grid-cols-[0.95fr_1.05fr] lg:gap-5">
-          <div className="rounded-[24px] border border-slate-200 bg-slate-50 p-4 sm:p-5">
-            <p className="text-sm font-semibold text-slate-900">Formulaire</p>
-            <div className="mt-4 space-y-3">
-              <div className="rounded-2xl border border-slate-200 bg-white p-4">
-                <p className="text-sm font-medium text-slate-800">Votre nom</p>
-                <div className="mt-3 h-10 rounded-xl border border-slate-200/80 bg-slate-50" />
+        <div className="grid gap-4 lg:grid-cols-[1fr_auto_1.08fr_auto_0.92fr] lg:items-center lg:gap-3">
+          <div className="rounded-[22px] border border-slate-200 bg-slate-50 p-4">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 1</p>
+            <p className="mt-2 text-base font-semibold text-slate-950">Formulaire</p>
+            <div className="mt-4 space-y-2.5">
+              <div className="rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm text-slate-700">Nom complet</div>
+              <div className="rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm text-slate-700">Email professionnel</div>
+              <div className="rounded-xl border border-primary/20 bg-primary/5 px-3 py-3 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
+            </div>
+          </div>
+
+          <div className="hidden lg:flex items-center justify-center text-slate-300">
+            <ArrowRight className="h-5 w-5" />
+          </div>
+
+          <div className="rounded-[22px] bg-primary p-4 text-white">
+            <div className="flex items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/70">Étape 2</p>
+                <p className="mt-2 text-base font-semibold">Qualification</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-white p-4">
-                <p className="text-sm font-medium text-slate-800">Email pro</p>
-                <div className="mt-3 h-10 rounded-xl border border-slate-200/80 bg-slate-50" />
+              <span className="rounded-full bg-white/12 px-3 py-1 text-xs font-medium text-white/85">Automatique</span>
+            </div>
+            <div className="mt-4 grid gap-3 sm:grid-cols-3">
+              <div className="flex min-h-[118px] flex-col items-center justify-center rounded-[18px] border border-white/12 bg-white/14 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+                <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/72">Score</p>
+                <p className="mt-3 text-3xl font-semibold tracking-tight text-white">9/10</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-white p-4">
-                <p className="text-sm font-medium text-slate-800">Budget disponible</p>
-                <div className="mt-3 grid gap-2">
-                  <div className="rounded-xl border border-slate-200/80 bg-slate-50 px-3 py-2 text-xs text-slate-700">1000 - 3000 EUR</div>
-                  <div className="rounded-xl border border-primary/30 bg-primary/5 px-3 py-2 text-xs font-medium text-primary">3000 - 10000 EUR</div>
-                </div>
+              <div className="flex min-h-[118px] flex-col items-center justify-center rounded-[18px] border border-white/12 bg-white/14 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+                <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/72">Profil</p>
+                <p className="mt-3 text-lg font-semibold leading-6 text-white">Budget validé</p>
+              </div>
+              <div className="flex min-h-[118px] flex-col items-center justify-center rounded-[18px] border border-white/12 bg-white/14 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+                <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/72">Action</p>
+                <p className="mt-3 text-lg font-semibold leading-6 text-white">Appel conseillé</p>
               </div>
             </div>
           </div>
 
-          <div className="space-y-4">
-            <div className="rounded-[24px] bg-primary p-5 text-white sm:p-6">
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/70">Qualification</p>
-              <div className="mt-4 grid gap-3 sm:grid-cols-3">
-                <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
-                  <p className="text-xs text-white/70">Score</p>
-                  <p className="mt-2 text-3xl font-semibold">9/10</p>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
-                  <p className="text-xs text-white/70">Tag</p>
-                  <p className="mt-2 text-lg font-semibold">budget valide</p>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
-                  <p className="text-xs text-white/70">Action</p>
-                  <p className="mt-2 text-lg font-semibold">Calendly</p>
-                </div>
-              </div>
-            </div>
+          <div className="hidden lg:flex items-center justify-center text-slate-300">
+            <ArrowRight className="h-5 w-5" />
+          </div>
 
-            <div className="rounded-[24px] border border-slate-200 bg-[#fffdf9] p-5 sm:p-6">
-              <div className="flex items-center justify-between gap-3">
-                <div>
-                  <p className="text-sm font-semibold text-slate-900">Tableau de bord prospects</p>
-                  <p className="text-sm text-muted-foreground">Vue simple pour traiter vite</p>
-                </div>
-                <Badge className="bg-slate-100 text-slate-700">3 nouveaux</Badge>
+          <div className="rounded-[22px] border border-slate-200 bg-[#fffdf9] p-4">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 3</p>
+            <p className="mt-2 text-base font-semibold text-slate-950">Conversion</p>
+            <div className="mt-4 space-y-3">
+              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+                <p className="text-sm font-medium text-slate-900">Appel de cadrage</p>
+                <p className="mt-1 text-xs text-slate-500">Redirection vers Calendly</p>
               </div>
-              <div className="mt-4 space-y-3">
-                {[
-                  { name: "Claire Dupont", status: "Qualifié", value: "Paiement proposé" },
-                  { name: "Thomas Leroy", status: "À rappeler", value: "Appel recommandé" },
-                  { name: "Julie Martin", status: "Nouveau", value: "Formulaire reçu" },
-                ].map((lead) => (
-                  <div key={lead.name} className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3">
-                    <div>
-                      <p className="text-sm font-medium text-slate-900">{lead.name}</p>
-                      <p className="text-xs text-muted-foreground">{lead.value}</p>
-                    </div>
-                    <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">
-                      {lead.status}
-                    </span>
-                  </div>
-                ))}
+              <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3">
+                <p className="text-sm font-medium text-emerald-900">Paiement d’audit</p>
+                <p className="mt-1 text-xs text-emerald-700">Ouverture du paiement Stripe</p>
               </div>
             </div>
           </div>
@@ -170,17 +165,16 @@ export function LandingPage() {
       <main>
         <section className="border-b border-slate-200/80 bg-[linear-gradient(180deg,#f9f4ea_0%,#fcfaf7_44%,#fcfaf7_100%)]">
           <div className="container relative section-shell pt-14 md:pt-20">
-            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)] lg:gap-12 xl:gap-14">
+            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.02fr)] lg:gap-10 xl:gap-12">
               <div className="mx-auto max-w-[560px] text-center lg:mx-0 lg:text-left">
                 <Badge className="border border-slate-200 bg-white px-4 py-1.5 text-slate-700">
                   Pour freelances, consultants et agences
                 </Badge>
                 <h1 className="mt-7 text-balance text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl md:text-6xl md:leading-[1.02]">
-                  Créez des formulaires qui convertissent en clients
+                  Transformez vos prospects en appels ou paiements automatiquement
                 </h1>
                 <p className="mt-6 max-w-[52ch] text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
-                  Créez un tunnel simple : formulaire, qualification automatique, redirection vers un appel ou paiement Stripe.
-                  Moins d’allers-retours, plus de prospects qui avancent.
+                  Moins de prospects inutiles. Plus de clients qualifiés.
                 </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
                   <Button size="lg" className="sm:min-w-[250px]" asChild>
@@ -193,23 +187,24 @@ export function LandingPage() {
                     <Link href="/f/audit-growth-call">Voir une démo</Link>
                   </Button>
                 </div>
-                <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm text-muted-foreground lg:justify-start">
-                  <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
-                    <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Prêt en moins d’une heure
-                  </span>
-                  <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
-                    <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Prospects mieux qualifiés
-                  </span>
-                  <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
-                    <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Stripe intégré
-                  </span>
+                <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-600 lg:justify-start">
+                  <span>Sans carte bancaire</span>
+                  <span className="hidden sm:inline text-slate-300">•</span>
+                  <span>Premier tunnel en quelques minutes</span>
+                  <span className="hidden sm:inline text-slate-300">•</span>
+                  <span>Pour freelances et agences</span>
+                </div>
+                <div className="mt-8 grid gap-3 sm:grid-cols-3">
+                  {proofStats.map((stat) => (
+                    <div key={stat.label} className="rounded-[20px] border border-slate-200 bg-white px-4 py-4 text-left shadow-[0_10px_24px_rgba(15,23,42,0.04)]">
+                      <p className="text-2xl font-semibold tracking-tight text-slate-950">{stat.value}</p>
+                      <p className="mt-1 text-sm leading-6 text-slate-600">{stat.label}</p>
+                    </div>
+                  ))}
                 </div>
               </div>
-              <div className="mx-auto flex w-full max-w-[720px] justify-center lg:justify-end">
-                <div className="w-full max-w-[660px]">
+              <div className="mx-auto flex w-full max-w-[700px] justify-center lg:justify-end">
+                <div className="w-full max-w-[620px]">
                   <ProductPreview />
                 </div>
               </div>
@@ -234,9 +229,9 @@ export function LandingPage() {
               </div>
             </div>
             <div className="space-y-5">
-              <div className="grid gap-4 sm:grid-cols-3">
+              <div className="grid items-stretch gap-4 sm:grid-cols-3">
                 {proofStats.map((stat) => (
-                  <Card key={stat.label} className="border-slate-200/80 bg-white/95 shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
+                  <Card key={stat.label} className="h-full border-slate-200/80 bg-white/95 shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
                     <CardContent className="p-6">
                       <p className="text-4xl font-semibold tracking-tight text-slate-950">{stat.value}</p>
                       <p className="mt-2 text-sm leading-6 text-slate-600">{stat.label}</p>
@@ -244,13 +239,15 @@ export function LandingPage() {
                   </Card>
                 ))}
               </div>
-              <div className="grid gap-4 md:grid-cols-3">
+              <div className="grid items-stretch gap-4 md:grid-cols-3">
                 {testimonials.map((testimonial) => (
-                  <Card key={testimonial.name} className="border-slate-200/80 bg-white/95 shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
-                    <CardContent className="p-6">
+                  <Card key={testimonial.name} className="h-full border-slate-200/80 bg-white/95 shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
+                    <CardContent className="flex h-full flex-col p-6">
                       <p className="text-sm leading-7 text-slate-700">“{testimonial.quote}”</p>
-                      <p className="mt-5 font-semibold text-slate-950">{testimonial.name}</p>
-                      <p className="text-xs uppercase tracking-[0.14em] text-slate-500">{testimonial.role}</p>
+                      <div className="mt-auto pt-5">
+                        <p className="font-semibold text-slate-950">{testimonial.name}</p>
+                        <p className="text-xs uppercase tracking-[0.14em] text-slate-500">{testimonial.role}</p>
+                      </div>
                     </CardContent>
                   </Card>
                 ))}
@@ -266,13 +263,13 @@ export function LandingPage() {
               En 4 étapes, de la demande au client.
             </h2>
           </div>
-          <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-10 grid items-stretch gap-5 md:grid-cols-2 xl:grid-cols-4">
             {steps.map((step, index) => {
               const Icon = step.icon;
 
               return (
-                <Card key={step.title} className="border-slate-200/80 bg-white/95 shadow-[0_20px_45px_rgba(15,23,42,0.06)]">
-                  <CardContent className="p-7">
+                <Card key={step.title} className="h-full border-slate-200/80 bg-white/95 shadow-[0_20px_45px_rgba(15,23,42,0.06)]">
+                  <CardContent className="flex h-full flex-col p-7">
                     <div className="flex items-center justify-between">
                       <span className="inline-flex rounded-full bg-secondary px-3 py-1 text-sm font-semibold text-accent">0{index + 1}</span>
                       <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary/5">
@@ -301,7 +298,15 @@ export function LandingPage() {
             </div>
             <Card className="border-slate-200/80 bg-white/95 shadow-[0_22px_50px_rgba(15,23,42,0.06)]">
               <CardContent className="p-7">
-                <div className="space-y-4">
+                <div className="grid gap-3 rounded-[20px] border border-slate-200 bg-slate-50 p-4">
+                  {comparisonItems.map((item) => (
+                    <div key={item.tool} className="flex items-center justify-between gap-4 rounded-2xl bg-white px-4 py-3">
+                      <p className="text-sm font-semibold text-slate-900">{item.tool}</p>
+                      <p className="text-sm text-slate-600">{item.role}</p>
+                    </div>
+                  ))}
+                </div>
+                <div className="mt-5 space-y-4">
                   {differences.map((item) => (
                     <div key={item} className="flex items-start gap-3">
                       <span className="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary/5">
