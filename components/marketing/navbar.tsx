@@ -9,7 +9,7 @@ export function MarketingNavbar() {
         <Logo />
         <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 lg:flex">
           <Link className="transition-colors hover:text-slate-950" href="#proof">Preuves</Link>
-          <Link className="transition-colors hover:text-slate-950" href="#how-it-works">Comment ca marche</Link>
+          <Link className="transition-colors hover:text-slate-950" href="#how-it-works">Comment ça marche</Link>
           <Link className="transition-colors hover:text-slate-950" href="#difference">Pourquoi FlowCapture</Link>
           <Link className="transition-colors hover:text-slate-950" href="#pricing">Tarifs</Link>
           <Link className="transition-colors hover:text-slate-950" href="#final-cta">Commencer</Link>
@@ -19,7 +19,7 @@ export function MarketingNavbar() {
             <Link href="/sign-in">Connexion</Link>
           </Button>
           <Button className="px-5 sm:px-6" asChild>
-            <Link href="/sign-up">Creer mon tunnel gratuitement</Link>
+            <Link href="/sign-up">Créer mon tunnel gratuitement</Link>
           </Button>
         </div>
       </div>

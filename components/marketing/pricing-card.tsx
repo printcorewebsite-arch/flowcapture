@@ -54,7 +54,7 @@ export function PricingCard({
           <Button asChild className="w-full">
             <Link href="/sign-up">Choisir {name}</Link>
           </Button>
-          <p className="text-center text-xs text-muted-foreground">Sans engagement. Changement d offre a tout moment.</p>
+          <p className="text-center text-xs text-muted-foreground">Sans engagement. Changement d’offre à tout moment.</p>
         </div>
       </CardContent>
     </Card>

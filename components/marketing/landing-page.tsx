@@ -15,20 +15,20 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 const proofStats = [
-  { value: "+32%", label: "de prospects qualifies en moyenne" },
-  { value: "2x", label: "plus d appels reserves sur les bons profils" },
+  { value: "+32%", label: "de prospects qualifiés en moyenne" },
+  { value: "2x", label: "plus d’appels réservés sur les bons profils" },
   { value: "-6h", label: "de relances manuelles par semaine" },
 ];
 
 const steps = [
   {
-    title: "Creez votre formulaire",
+    title: "Créez votre formulaire",
     description: "Choisissez les questions utiles, pas un formulaire fourre-tout.",
     icon: MousePointerClick,
   },
   {
-    title: "Qualifiez les bons leads",
-    description: "Score, tags et champs cles pour filtrer les demandes serieuses.",
+    title: "Qualifiez les bons prospects",
+    description: "Score, tags et champs clés pour filtrer les demandes sérieuses.",
     icon: Filter,
   },
   {
@@ -38,58 +38,58 @@ const steps = [
   },
   {
     title: "Convertissez en client",
-    description: "Faites reserver un appel ou payer des la fin du formulaire.",
+    description: "Faites réserver un appel ou payer dès la fin du formulaire.",
     icon: CreditCard,
   },
 ];
 
 const differences = [
-  "Recuperez moins de curieux et plus de prospects prets a acheter.",
-  "Qualifiez automatiquement chaque lead au lieu de relire chaque reponse a la main.",
-  "Envoyez les meilleurs profils vers un call et les autres vers la bonne suite.",
-  "Vendez un audit, un acompte ou un demarrage avec Stripe des la fin du formulaire.",
+  "Récupérez moins de curieux et plus de prospects prêts à acheter.",
+  "Qualifiez automatiquement chaque prospect au lieu de relire chaque réponse à la main.",
+  "Envoyez les meilleurs profils vers un appel et les autres vers la bonne suite.",
+  "Vendez un audit, un acompte ou un démarrage avec Stripe dès la fin du formulaire.",
   "Pilotez tout depuis un tunnel complet, pas juste un formulaire de plus.",
 ];
 
 const testimonials = [
   {
-    quote: "On ne perd plus nos meilleurs prospects dans un formulaire passif. Les appels arrivent deja qualifies.",
+    quote: "On ne perd plus nos meilleurs prospects dans un formulaire passif. Les appels arrivent déjà qualifiés.",
     name: "Sophie Martin",
     role: "Consultante acquisition",
   },
   {
-    quote: "On a remplace Typeform + Calendly + relances manuelles par un tunnel qui vend vraiment.",
+    quote: "On a remplacé Typeform + Calendly + relances manuelles par un tunnel qui vend vraiment.",
     name: "Nicolas Perez",
     role: "Fondateur, agence B2B",
   },
   {
-    quote: "Le paiement a la sortie du formulaire nous a permis de vendre nos audits sans friction.",
+    quote: "Le paiement à la sortie du formulaire nous a permis de vendre nos audits sans friction.",
     name: "Camille Bernard",
     role: "Freelance no-code",
   },
 ];
 
 const useCases = [
-  "Freelance: filtrer les prospects avant le call",
-  "Agence: standardiser le brief entrant",
-  "Consultant: vendre un audit avant l appel",
+  "Freelance : filtrer les prospects avant l’appel",
+  "Agence : standardiser le brief entrant",
+  "Consultant : vendre un audit avant l’appel",
 ];
 
 function ProductPreview() {
   return (
-    <div className="overflow-hidden rounded-[32px] border border-slate-200 bg-white shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+    <div className="overflow-hidden rounded-[30px] border border-slate-200 bg-white shadow-[0_22px_54px_rgba(15,23,42,0.08)]">
       <div className="border-b border-slate-200 bg-slate-50 px-5 py-4 sm:px-6">
         <div className="flex items-center justify-between rounded-[22px] border border-slate-200 bg-white px-4 py-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Tunnel actif</p>
             <h3 className="mt-1 text-lg font-semibold tracking-tight text-slate-950">Audit croissance B2B</h3>
           </div>
-          <Badge className="bg-emerald-100 text-emerald-900">Publie</Badge>
+          <Badge className="bg-emerald-100 text-emerald-900">Publié</Badge>
         </div>
       </div>
 
       <div className="p-5 sm:p-6">
-        <div className="grid gap-4 lg:grid-cols-[0.95fr_1.05fr]">
+        <div className="grid items-start gap-4 lg:grid-cols-[0.95fr_1.05fr] lg:gap-5">
           <div className="rounded-[24px] border border-slate-200 bg-slate-50 p-4 sm:p-5">
             <p className="text-sm font-semibold text-slate-900">Formulaire</p>
             <div className="mt-4 space-y-3">
@@ -140,9 +140,9 @@ function ProductPreview() {
               </div>
               <div className="mt-4 space-y-3">
                 {[
-                  { name: "Claire Dupont", status: "Qualifie", value: "Paiement propose" },
-                  { name: "Thomas Leroy", status: "A rappeler", value: "Call recommande" },
-                  { name: "Julie Martin", status: "Nouveau", value: "Formulaire recu" },
+                  { name: "Claire Dupont", status: "Qualifié", value: "Paiement proposé" },
+                  { name: "Thomas Leroy", status: "À rappeler", value: "Appel recommandé" },
+                  { name: "Julie Martin", status: "Nouveau", value: "Formulaire reçu" },
                 ].map((lead) => (
                   <div key={lead.name} className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3">
                     <div>
@@ -170,46 +170,48 @@ export function LandingPage() {
       <main>
         <section className="border-b border-slate-200/80 bg-[linear-gradient(180deg,#f9f4ea_0%,#fcfaf7_44%,#fcfaf7_100%)]">
           <div className="container relative section-shell pt-14 md:pt-20">
-            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)] lg:gap-12 xl:gap-14">
               <div className="mx-auto max-w-[560px] text-center lg:mx-0 lg:text-left">
                 <Badge className="border border-slate-200 bg-white px-4 py-1.5 text-slate-700">
-                  Pour freelancers, consultants et agences
+                  Pour freelances, consultants et agences
                 </Badge>
                 <h1 className="mt-7 text-balance text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl md:text-6xl md:leading-[1.02]">
-                  Creez des formulaires qui convertissent en clients
+                  Créez des formulaires qui convertissent en clients
                 </h1>
                 <p className="mt-6 max-w-[52ch] text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
-                  Creez un tunnel simple: formulaire, qualification automatique, redirection vers un appel ou paiement Stripe.
-                  Moins d allers-retours, plus de prospects qui avancent.
+                  Créez un tunnel simple : formulaire, qualification automatique, redirection vers un appel ou paiement Stripe.
+                  Moins d’allers-retours, plus de prospects qui avancent.
                 </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
                   <Button size="lg" className="sm:min-w-[250px]" asChild>
                     <Link href="/sign-up">
-                      Creer mon tunnel gratuitement
+                      Créer mon tunnel gratuitement
                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
                   <Button variant="outline" size="lg" className="sm:min-w-[190px]" asChild>
-                    <Link href="/f/audit-growth-call">Voir une demo</Link>
+                    <Link href="/f/audit-growth-call">Voir une démo</Link>
                   </Button>
                 </div>
                 <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm text-muted-foreground lg:justify-start">
                   <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
                     <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Lance en moins d une heure
+                    Prêt en moins d’une heure
                   </span>
                   <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
                     <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Prospects mieux qualifies
+                    Prospects mieux qualifiés
                   </span>
                   <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2.5">
                     <CheckCircle2 className="h-4 w-4 text-accent" />
-                    Stripe integre
+                    Stripe intégré
                   </span>
                 </div>
               </div>
-              <div className="mx-auto w-full max-w-[720px]">
-                <ProductPreview />
+              <div className="mx-auto flex w-full max-w-[720px] justify-center lg:justify-end">
+                <div className="w-full max-w-[660px]">
+                  <ProductPreview />
+                </div>
               </div>
             </div>
           </div>
@@ -218,7 +220,7 @@ export function LandingPage() {
         <section id="proof" className="container section-shell">
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
             <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Preuves</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Preuves</p>
               <h2 className="section-heading mt-4 max-w-lg">
                 Plus de bons prospects. Moins de temps perdu.
               </h2>
@@ -259,9 +261,9 @@ export function LandingPage() {
 
         <section id="how-it-works" className="container section-shell">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Comment ca marche</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Comment ça marche</p>
             <h2 className="section-heading mt-4">
-              En 4 etapes, de la demande au client.
+              En 4 étapes, de la demande au client.
             </h2>
           </div>
           <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
@@ -289,12 +291,12 @@ export function LandingPage() {
         <section id="difference" className="container section-shell">
           <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Pourquoi c est different</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Pourquoi c’est différent</p>
               <h2 className="section-heading mt-4 max-w-lg">
                 Typeform collecte. FlowCapture convertit.
               </h2>
               <p className="section-copy mt-5 max-w-xl">
-                Ici, le formulaire n est qu un debut. Le vrai job, c est qualifier, orienter et faire avancer le prospect.
+                Ici, le formulaire n’est qu’un début. Le vrai travail, c’est qualifier, orienter et faire avancer le prospect.
               </p>
             </div>
             <Card className="border-slate-200/80 bg-white/95 shadow-[0_22px_50px_rgba(15,23,42,0.06)]">
@@ -316,12 +318,12 @@ export function LandingPage() {
 
         <section id="demo" className="container section-shell">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Apercu produit</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Aperçu produit</p>
             <h2 className="section-heading mt-4">
               Voyez exactement ce que vos prospects verront.
             </h2>
             <p className="section-copy mt-5">
-              Formulaire, qualification, dashboard et paiement. Tout est visible en un coup d oeil.
+              Formulaire, qualification, tableau de bord et paiement. Tout est visible en un coup d’œil.
             </p>
           </div>
           <div className="mt-12">
@@ -330,7 +332,7 @@ export function LandingPage() {
           <div className="mt-9 flex justify-center">
             <Button asChild size="lg" className="min-w-[180px]">
               <Link href="/f/audit-growth-call">
-                Voir une demo
+                Voir une démo
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
@@ -341,10 +343,10 @@ export function LandingPage() {
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Tarifs</p>
             <h2 className="section-heading mt-4">
-              Commencez gratuitement. Passez payant quand ca convertit.
+              Commencez gratuitement. Passez au payant quand ça convertit.
             </h2>
             <p className="section-copy mt-5">
-              Testez sans risque, gardez ce qui rapporte, upgradez quand vous avez plus de volume.
+              Testez sans risque, gardez ce qui rapporte, passez à l’offre supérieure quand vous avez plus de volume.
             </p>
           </div>
           <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
@@ -352,35 +354,35 @@ export function LandingPage() {
               name="Gratuit"
               price="0 EUR"
               description="Pour tester votre premier tunnel de capture."
-              microcopy="Ideal pour valider votre offre"
-              features={["1 formulaire", "20 reponses / mois", "Marque FlowCapture visible", "Lien Calendly"]}
+              microcopy="Idéal pour valider votre offre"
+              features={["1 formulaire", "20 réponses / mois", "Marque FlowCapture visible", "Lien Calendly"]}
             />
             <PricingCard
               name="Pro"
               price="49 EUR"
-              description="Pour freelancers, consultants et independants qui veulent vendre plus vite."
-              microcopy="Le meilleur ratio simplicite / revenu"
+              description="Pour freelances, consultants et indépendants qui veulent vendre plus vite."
+              microcopy="Le meilleur ratio simplicité / revenu"
               features={[
                 "10 formulaires",
-                "500 reponses / mois",
+                "500 réponses / mois",
                 "Qualification et logique conditionnelle",
                 "Export CSV",
-                "Stripe integre",
+                "Stripe intégré",
                 "Suppression du branding",
               ]}
               highlighted
             />
             <PricingCard
-              name="Equipe"
+              name="Équipe"
               price="149 EUR"
-              description="Pour agences et equipes qui traitent plus de prospects et plus de volume."
+              description="Pour agences et équipes qui traitent plus de prospects et plus de volume."
               microcopy="Pour industrialiser votre acquisition"
               features={[
                 "50 formulaires",
-                "5000 reponses / mois",
-                "Membres equipe",
-                "Priorite support",
-                "Analyses pretes",
+                "5000 réponses / mois",
+                "Membres d’équipe",
+                "Support prioritaire",
+                "Analyses prêtes",
               ]}
             />
           </div>
@@ -390,14 +392,14 @@ export function LandingPage() {
           <Card className="overflow-hidden border-0 bg-primary text-white shadow-[0_30px_80px_rgba(13,76,136,0.25)]">
             <CardContent className="flex flex-col items-start justify-between gap-8 p-8 sm:p-10 md:flex-row md:items-center md:p-12">
               <div className="max-w-2xl">
-                <p className="text-sm uppercase tracking-[0.2em] text-white/70">Derniere etape</p>
-                <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Pret a transformer vos leads en clients ?</h2>
+                <p className="text-sm uppercase tracking-[0.2em] text-white/70">Dernière étape</p>
+                <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Prêt à transformer vos prospects en clients ?</h2>
                 <p className="mt-4 max-w-xl text-base leading-8 text-white/80">
-                  Lancez votre tunnel aujourd hui, testez gratuitement et remplacez enfin les formulaires qui ne vendent pas.
+                  Lancez votre tunnel aujourd’hui, testez gratuitement et remplacez enfin les formulaires qui ne vendent pas.
                 </p>
               </div>
               <Button className="min-w-[250px] bg-white text-primary shadow-[0_18px_38px_rgba(255,255,255,0.18)] hover:bg-white/92" size="lg" asChild>
-                <Link href="/sign-up">Creer mon compte gratuitement</Link>
+                <Link href="/sign-up">Créer mon compte gratuitement</Link>
               </Button>
             </CardContent>
           </Card>
