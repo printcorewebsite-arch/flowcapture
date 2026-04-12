@@ -110,26 +110,26 @@ function ProductPreview() {
             <ArrowRight className="h-5 w-5" />
           </div>
 
-          <div className="rounded-[22px] bg-primary p-4 text-white">
+          <div className="rounded-[20px] bg-primary px-4 py-3.5 text-white sm:px-5 sm:py-4">
             <div className="flex items-center justify-between gap-3">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/70">Étape 2</p>
-                <p className="mt-2 text-base font-semibold">Qualification</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/62">Étape 2</p>
+                <p className="mt-1.5 text-base font-semibold">Qualification</p>
               </div>
-              <span className="rounded-full bg-white/12 px-3 py-1 text-xs font-medium text-white/85">Automatique</span>
+              <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/78">Automatique</span>
             </div>
-            <div className="mt-4 grid gap-3 sm:grid-cols-3">
-              <div className="flex min-h-[118px] flex-col items-center justify-center rounded-[18px] border border-white/12 bg-white/14 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
-                <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/72">Score</p>
-                <p className="mt-3 text-3xl font-semibold tracking-tight text-white">9/10</p>
+            <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <div className="flex min-h-[108px] flex-col items-center justify-center rounded-[20px] bg-white/12 px-5 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-all duration-200 hover:bg-white/14">
+                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Score</p>
+                <p className="mt-2 text-[2.1rem] font-semibold leading-none tracking-tight text-white">9/10</p>
               </div>
-              <div className="flex min-h-[118px] flex-col items-center justify-center rounded-[18px] border border-white/12 bg-white/14 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
-                <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/72">Profil</p>
-                <p className="mt-3 text-lg font-semibold leading-6 text-white">Budget validé</p>
+              <div className="flex min-h-[108px] flex-col items-center justify-center rounded-[20px] bg-white/12 px-5 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-all duration-200 hover:bg-white/14">
+                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Profil</p>
+                <p className="mt-2 text-base font-semibold leading-6 text-white">Budget validé</p>
               </div>
-              <div className="flex min-h-[118px] flex-col items-center justify-center rounded-[18px] border border-white/12 bg-white/14 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
-                <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/72">Action</p>
-                <p className="mt-3 text-lg font-semibold leading-6 text-white">Appel conseillé</p>
+              <div className="flex min-h-[108px] flex-col items-center justify-center rounded-[20px] bg-white/12 px-5 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-all duration-200 hover:bg-white/14">
+                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/60">Action</p>
+                <p className="mt-2 text-base font-semibold leading-6 text-white">Appel conseillé</p>
               </div>
             </div>
           </div>
