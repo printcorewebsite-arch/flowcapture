@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function MarketingNavbar() {
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-background/95 backdrop-blur">
+    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-background/92 backdrop-blur-md">
       <div className="container flex h-[72px] items-center justify-between gap-4">
         <Logo />
         <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 lg:flex">

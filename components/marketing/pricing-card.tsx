@@ -24,8 +24,8 @@ export function PricingCard({
     <Card
       className={
         highlighted
-          ? "flex h-full flex-col overflow-hidden border-primary/25 bg-white shadow-[0_26px_60px_rgba(13,76,136,0.14)] lg:-translate-y-2"
-          : "flex h-full flex-col overflow-hidden border-slate-200/80 bg-white shadow-[0_18px_40px_rgba(15,23,42,0.06)]"
+          ? "flex h-full flex-col overflow-hidden border-primary/20 bg-white shadow-[0_24px_54px_rgba(13,76,136,0.12)] lg:-translate-y-2 hover:shadow-[0_28px_58px_rgba(13,76,136,0.14)]"
+          : "flex h-full flex-col overflow-hidden border-slate-200/80 bg-white hover:shadow-[0_22px_44px_rgba(15,23,42,0.08)]"
       }
     >
       <CardHeader className="space-y-3 p-7">

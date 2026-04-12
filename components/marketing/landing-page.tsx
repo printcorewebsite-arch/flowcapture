@@ -91,9 +91,9 @@ const trustItems = [
 
 function ProductPreview() {
   return (
-    <div className="overflow-hidden rounded-[24px] border border-slate-200 bg-white shadow-[0_16px_36px_rgba(15,23,42,0.06)]">
+    <div className="overflow-hidden rounded-[24px] border border-slate-200/90 bg-white shadow-[0_20px_44px_rgba(15,23,42,0.08)]">
       <div className="border-b border-slate-200 bg-slate-50 px-5 py-4 sm:px-6">
-        <div className="flex items-center justify-between rounded-[22px] border border-slate-200 bg-white px-4 py-3">
+        <div className="flex items-center justify-between rounded-[20px] border border-slate-200/90 bg-white px-4 py-3 shadow-[0_10px_24px_rgba(15,23,42,0.04)]">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Tunnel actif</p>
             <h3 className="mt-1 text-lg font-semibold tracking-tight text-slate-950">Audit croissance B2B</h3>
@@ -104,19 +104,19 @@ function ProductPreview() {
 
       <div className="p-5 sm:p-6">
         <div className="grid gap-4 md:grid-cols-3 md:gap-6 md:items-stretch">
-          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] border border-slate-200 bg-slate-50 p-5">
+          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] border border-slate-200/90 bg-slate-50/90 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)]">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 1</p>
               <p className="mt-2 text-base font-semibold text-slate-950">Formulaire</p>
             </div>
             <div className="space-y-3">
-              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700">Nom complet</div>
-              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700">Email professionnel</div>
-              <div className="rounded-xl border border-primary/20 bg-primary/5 px-4 py-3 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
+              <div className="rounded-xl border border-slate-200/90 bg-white px-4 py-3 text-sm text-slate-700 shadow-[0_6px_16px_rgba(15,23,42,0.03)]">Nom complet</div>
+              <div className="rounded-xl border border-slate-200/90 bg-white px-4 py-3 text-sm text-slate-700 shadow-[0_6px_16px_rgba(15,23,42,0.03)]">Email professionnel</div>
+              <div className="rounded-xl border border-primary/15 bg-primary/5 px-4 py-3 text-sm font-medium text-primary shadow-[0_6px_16px_rgba(13,76,136,0.06)]">Budget : 3 000 - 10 000 EUR</div>
             </div>
           </div>
 
-          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] bg-primary p-5 text-white">
+          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] bg-primary p-5 text-white shadow-[0_18px_38px_rgba(13,76,136,0.18)]">
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-white/62">Étape 2</p>
@@ -124,7 +124,7 @@ function ProductPreview() {
               </div>
               <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/80">Automatique</span>
             </div>
-            <div className="rounded-[18px] bg-white/10 px-4 py-4">
+            <div className="rounded-[18px] bg-white/12 px-4 py-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
               <div className="flex justify-between items-center gap-4">
                 <div className="text-center">
                   <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Score</p>
@@ -144,17 +144,17 @@ function ProductPreview() {
             </div>
           </div>
 
-          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] border border-slate-200 bg-[#fffdf9] p-5">
+          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] border border-slate-200/90 bg-[#fffdf9] p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)]">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 3</p>
               <p className="mt-2 text-base font-semibold text-slate-950">Conversion</p>
             </div>
             <div className="space-y-3">
-              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+              <div className="rounded-xl border border-slate-200/90 bg-white px-4 py-3 shadow-[0_6px_16px_rgba(15,23,42,0.03)]">
                 <p className="text-sm font-medium text-slate-900">Appel de cadrage</p>
                 <p className="mt-1 text-xs text-slate-500">Redirection vers Calendly</p>
               </div>
-              <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3">
+              <div className="rounded-xl border border-emerald-200/80 bg-emerald-50 px-4 py-3 shadow-[0_6px_16px_rgba(16,185,129,0.06)]">
                 <p className="text-sm font-medium text-emerald-900">Paiement d’audit</p>
                 <p className="mt-1 text-xs text-emerald-700">Ouverture du paiement Stripe</p>
               </div>
@@ -207,7 +207,7 @@ export function LandingPage() {
                 </div>
                 <div className="mt-8 grid gap-3 sm:grid-cols-3">
                   {proofStats.map((stat) => (
-                    <div key={stat.label} className="rounded-[20px] border border-slate-200 bg-white px-4 py-4 text-left shadow-[0_10px_24px_rgba(15,23,42,0.04)]">
+                    <div key={stat.label} className="rounded-[20px] border border-slate-200/90 bg-white px-4 py-4 text-left shadow-[0_10px_22px_rgba(15,23,42,0.04)]">
                       <p className="text-2xl font-semibold tracking-tight text-slate-950">{stat.value}</p>
                       <p className="mt-1 text-sm leading-6 text-slate-600">{stat.label}</p>
                     </div>
@@ -220,7 +220,7 @@ export function LandingPage() {
                     return (
                       <span
                         key={item.label}
-                        className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2 text-sm text-slate-700"
+                        className="inline-flex items-center gap-2 rounded-full border border-slate-200/90 bg-white px-3.5 py-2 text-sm text-slate-700 shadow-[0_6px_14px_rgba(15,23,42,0.03)]"
                       >
                         <Icon className="h-4 w-4 text-primary" />
                         {item.label}
@@ -257,7 +257,7 @@ export function LandingPage() {
             <div className="space-y-5">
               <div className="grid items-stretch gap-4 sm:grid-cols-3">
                 {proofStats.map((stat) => (
-                  <Card key={stat.label} className="h-full border-slate-200/80 bg-white/95 shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
+                  <Card key={stat.label} className="h-full border-slate-200/80 bg-white/95 hover:shadow-[0_22px_42px_rgba(15,23,42,0.08)]">
                     <CardContent className="p-6">
                       <p className="text-4xl font-semibold tracking-tight text-slate-950">{stat.value}</p>
                       <p className="mt-2 text-sm leading-6 text-slate-600">{stat.label}</p>
@@ -267,7 +267,7 @@ export function LandingPage() {
               </div>
               <div className="grid items-stretch gap-4 md:grid-cols-3">
                 {testimonials.map((testimonial) => (
-                  <Card key={testimonial.name} className="h-full border-slate-200/80 bg-white/95 shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
+                  <Card key={testimonial.name} className="h-full border-slate-200/80 bg-white/95 hover:shadow-[0_22px_42px_rgba(15,23,42,0.08)]">
                     <CardContent className="flex h-full flex-col p-6">
                       <p className="text-sm leading-7 text-slate-700">“{testimonial.quote}”</p>
                       <div className="mt-auto pt-5">
@@ -294,7 +294,7 @@ export function LandingPage() {
               const Icon = step.icon;
 
               return (
-                <Card key={step.title} className="h-full border-slate-200/80 bg-white/95 shadow-[0_20px_45px_rgba(15,23,42,0.06)]">
+                <Card key={step.title} className="h-full border-slate-200/80 bg-white/95 hover:shadow-[0_24px_44px_rgba(15,23,42,0.08)]">
                   <CardContent className="flex h-full flex-col p-7">
                     <div className="flex items-center justify-between">
                       <span className="inline-flex rounded-full bg-secondary px-3 py-1 text-sm font-semibold text-accent">0{index + 1}</span>
@@ -322,7 +322,7 @@ export function LandingPage() {
                 Ici, le formulaire n’est qu’un début. Le vrai travail, c’est qualifier, orienter et faire avancer le prospect.
               </p>
             </div>
-            <Card className="border-slate-200/80 bg-white/95 shadow-[0_22px_50px_rgba(15,23,42,0.06)]">
+            <Card className="border-slate-200/80 bg-white/95">
               <CardContent className="p-7">
                 <div className="grid gap-3 rounded-[20px] border border-slate-200 bg-slate-50 p-4">
                   {comparisonItems.map((item) => (
