@@ -7,6 +7,7 @@ export function PricingCard({
   name,
   price,
   description,
+  decisionLabel,
   microcopy,
   features,
   highlighted,
@@ -14,6 +15,7 @@ export function PricingCard({
   name: string;
   price: string;
   description: string;
+  decisionLabel?: string;
   microcopy?: string;
   features: string[];
   highlighted?: boolean;
@@ -33,6 +35,7 @@ export function PricingCard({
           </div>
         ) : null}
         <CardTitle className="text-xl text-slate-950">{name}</CardTitle>
+        {decisionLabel ? <p className="text-sm font-medium text-slate-500">{decisionLabel}</p> : null}
         <div className="border-b border-slate-200/80 pb-5">
           <p className="text-4xl font-semibold tracking-tight text-slate-950">{price}</p>
           <p className="mt-2 max-w-sm text-sm leading-7 text-slate-600">{description}</p>

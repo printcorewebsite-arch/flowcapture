@@ -4,8 +4,10 @@ import {
   BadgeCheck,
   CheckCircle2,
   CreditCard,
+  Download,
   Filter,
   MousePointerClick,
+  ShieldCheck,
   Sparkles,
 } from "lucide-react";
 import { MarketingNavbar } from "@/components/marketing/navbar";
@@ -81,6 +83,12 @@ const comparisonItems = [
   { tool: "FlowCapture", role: "qualification + redirection + paiement" },
 ];
 
+const trustItems = [
+  { label: "Stripe intégré", icon: CreditCard },
+  { label: "Export CSV", icon: Download },
+  { label: "Logique conditionnelle", icon: ShieldCheck },
+];
+
 function ProductPreview() {
   return (
     <div className="overflow-hidden rounded-[24px] border border-slate-200 bg-white shadow-[0_16px_36px_rgba(15,23,42,0.06)]">
@@ -95,24 +103,60 @@ function ProductPreview() {
       </div>
 
       <div className="p-5 sm:p-6">
-        <div className="rounded-[22px] border border-slate-200 bg-slate-50 p-5 sm:p-6">
-          <div className="rounded-[22px] bg-primary px-5 py-5 text-white sm:px-6 sm:py-6">
-            <div className="flex items-start justify-between gap-4">
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/62">Qualification</p>
-                <p className="mt-1.5 text-2xl font-semibold tracking-tight text-white">9/10</p>
-              </div>
-              <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/80">Qualifié</span>
+        <div className="grid gap-4 md:grid-cols-3 md:gap-6 md:items-stretch">
+          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] border border-slate-200 bg-slate-50 p-5">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 1</p>
+              <p className="mt-2 text-base font-semibold text-slate-950">Formulaire</p>
             </div>
+            <div className="space-y-3">
+              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700">Nom complet</div>
+              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700">Email professionnel</div>
+              <div className="rounded-xl border border-primary/20 bg-primary/5 px-4 py-3 text-sm font-medium text-primary">Budget : 3 000 - 10 000 EUR</div>
+            </div>
+          </div>
 
-            <div className="mt-6 space-y-4">
-              <div className="rounded-[18px] bg-white/10 px-4 py-4">
-                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Profil</p>
-                <p className="mt-2 text-base font-semibold text-white">Budget validé</p>
+          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] bg-primary p-5 text-white">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-white/62">Étape 2</p>
+                <p className="mt-2 text-base font-semibold text-white">Qualification</p>
               </div>
-              <div className="rounded-[18px] bg-white/10 px-4 py-4">
-                <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Action</p>
-                <p className="mt-2 text-base font-semibold text-white">Appel conseillé</p>
+              <span className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-medium text-white/80">Automatique</span>
+            </div>
+            <div className="rounded-[18px] bg-white/10 px-4 py-4">
+              <div className="flex justify-between items-center gap-4">
+                <div className="text-center">
+                  <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Score</p>
+                  <p className="mt-2 text-[2rem] font-semibold leading-none tracking-tight text-white">9/10</p>
+                </div>
+                <div className="h-12 w-px bg-white/12" />
+                <div className="text-center">
+                  <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Profil</p>
+                  <p className="mt-2 text-sm font-semibold leading-5 text-white">Budget validé</p>
+                </div>
+                <div className="h-12 w-px bg-white/12" />
+                <div className="text-center">
+                  <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-white/58">Action</p>
+                  <p className="mt-2 text-sm font-semibold leading-5 text-white">Appel conseillé</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex h-full min-h-[260px] flex-col justify-between rounded-[22px] border border-slate-200 bg-[#fffdf9] p-5">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Étape 3</p>
+              <p className="mt-2 text-base font-semibold text-slate-950">Conversion</p>
+            </div>
+            <div className="space-y-3">
+              <div className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+                <p className="text-sm font-medium text-slate-900">Appel de cadrage</p>
+                <p className="mt-1 text-xs text-slate-500">Redirection vers Calendly</p>
+              </div>
+              <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3">
+                <p className="text-sm font-medium text-emerald-900">Paiement d’audit</p>
+                <p className="mt-1 text-xs text-emerald-700">Ouverture du paiement Stripe</p>
               </div>
             </div>
           </div>
@@ -138,6 +182,9 @@ export function LandingPage() {
                   Transformez vos prospects en appels ou paiements automatiquement
                 </h1>
                 <p className="mt-6 max-w-[52ch] text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
+                  Filtrez les demandes sérieuses, envoyez les bons profils vers un appel et déclenchez un paiement quand il faut.
+                </p>
+                <p className="mt-3 text-lg font-medium text-slate-900">
                   Moins de prospects inutiles. Plus de clients qualifiés.
                 </p>
                 <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
@@ -165,6 +212,21 @@ export function LandingPage() {
                       <p className="mt-1 text-sm leading-6 text-slate-600">{stat.label}</p>
                     </div>
                   ))}
+                </div>
+                <div className="mt-5 flex flex-wrap justify-center gap-3 lg:justify-start">
+                  {trustItems.map((item) => {
+                    const Icon = item.icon;
+
+                    return (
+                      <span
+                        key={item.label}
+                        className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2 text-sm text-slate-700"
+                      >
+                        <Icon className="h-4 w-4 text-primary" />
+                        {item.label}
+                      </span>
+                    );
+                  })}
                 </div>
               </div>
               <div className="mx-auto flex w-full max-w-[700px] justify-center lg:justify-end">
@@ -322,6 +384,7 @@ export function LandingPage() {
             <PricingCard
               name="Gratuit"
               price="0 EUR"
+              decisionLabel="Pour tester votre premier tunnel"
               description="Pour tester votre premier tunnel de capture."
               microcopy="Idéal pour valider votre offre"
               features={["1 formulaire", "20 réponses / mois", "Marque FlowCapture visible", "Lien Calendly"]}
@@ -329,6 +392,7 @@ export function LandingPage() {
             <PricingCard
               name="Pro"
               price="49 EUR"
+              decisionLabel="Pour vendre plus vite en solo"
               description="Pour freelances, consultants et indépendants qui veulent vendre plus vite."
               microcopy="Le meilleur ratio simplicité / revenu"
               features={[
@@ -344,6 +408,7 @@ export function LandingPage() {
             <PricingCard
               name="Équipe"
               price="149 EUR"
+              decisionLabel="Pour structurer et scaler l’acquisition"
               description="Pour agences et équipes qui traitent plus de prospects et plus de volume."
               microcopy="Pour industrialiser votre acquisition"
               features={[

@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "FlowCapture",
-  description: "Le formulaire qui transforme un visiteur en lead qualifie, appel reserve ou client payant.",
+  description: "Le formulaire qui transforme un visiteur en prospect qualifié, appel réservé ou client payant.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
